@@ -1,0 +1,174 @@
+picocom v3.1
+
+port is        : /dev/ttyACM0
+flowcontrol    : none
+baudrate is    : 115200
+parity is      : none
+databits are   : 8
+stopbits are   : 1
+escape is      : C-a
+local echo is  : no
+noinit is      : no
+noreset is     : no
+hangup is      : no
+nolock is      : no
+send_cmd is    : sz -vv
+receive_cmd is : rz -vv -E
+imap is        : 
+omap is        : 
+emap is        : crcrlf,delbs,
+logfile is     : none
+initstring     : none
+exit_after is  : not set
+exit is        : no
+
+Type [C-a] [C-h] to see available commands
+Terminal ready
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 1236, local: 1244)
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 1238, local: 1251)
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: Disconnected (reason 0x08)
+*** Booting nRF Connect SDK v3.3.1-1d7a0b0e49b8 ***
+*** Using Zephyr OS v4.3.99-37e6c28576ee ***
+I: Starting Channel Sounding Initiator Sample
+I: SoftDevice Controller build revision: 
+I: fc 51 7a e9 58 2c 6f fb |.Qz.X,o.
+I: 6d 35 9f 17 3e 08 c8 c1 |m5..>...
+I: 7b e9 5b 95             |{.[.    
+I: HW Platform: Nordic Semiconductor (0x0002)
+I: HW Variant: nRF54Lx (0x0005)
+I: Firmware: Standard Bluetooth controller (0x00) Version 252.31313 Build 1865177321
+I: HCI transport: SDC
+I: Identity: E5:AC:E8:3D:60:36 (random)
+I: HCI: version 6.3 (0x11) revision 0x301f, manufacturer 0x0059
+I: LMP: version 6.3 (0x11) subver 0x301f
+
+Terminating...
+Thanks for using picocom

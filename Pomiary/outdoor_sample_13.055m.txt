@@ -1,0 +1,319 @@
+picocom v3.1
+
+port is        : /dev/ttyACM0
+flowcontrol    : none
+baudrate is    : 115200
+parity is      : none
+databits are   : 8
+stopbits are   : 1
+escape is      : C-a
+local echo is  : no
+noinit is      : no
+noreset is     : no
+hangup is      : no
+nolock is      : no
+send_cmd is    : sz -vv
+receive_cmd is : rz -vv -E
+imap is        : 
+omap is        : 
+emap is        : crcrlf,delbs,
+logfile is     : none
+initstring     : none
+exit_after is  : not set
+exit is        : no
+
+Type [C-a] [C-h] to see available commands
+Terminal ready
+I: Latest distance estimates on antenna path 0: ifft: 13.16, phase_slope: 16.55, rtt: 10.37 meters
+I: Latest distance estimates on antenna path 0: ifft: 13.10, phase_slope: 16.57, rtt: 10.37 meters
+I: Latest distance estimates on antenna path 0: ifft: 13.10, phase_slope: 16.55, rtt: 11.51 meters
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: Latest distance estimates on anI: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 3430, local: 3429)
+tenna path 0: ifft: 13.10, phase_slope: 16.57, rtt: 11.51 meters
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: Latest distance estimates on anI: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 3432, local: 3431)
+tenna path 0: ifft: 13.10, phase_slope: 16.60, rtt: 11.51 meters
+I: Latest distance estimates on antenna path 0: ifft: 13.10, phase_slope: 16.57, rtt: 11.51 meters
+I: Latest distance estimates on antenna path 0: ifft: 13.20, phase_slope: 16.55, rtt: 11.51 meters
+I: Latest distance estimates on antenna path 0: ifft: 13.34, phase_slope: 16.55, rtt: 11.51 meters
+I: Latest distance estimates on antenna path 0: ifft: 13.34, phase_slope: 16.33, rtt: 11.51 meters
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: Latest distance estimates on antenna path I: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 3438, local: 3437)
+0: ifft: 13.39, phase_slope: 16.33, rtt: 11.55 meters
+I: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 3439, local: 3440)
+I: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 3440, local: 3441)
+W: All subevents in ranging counter 3441 were aborted
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: Latest distance estimates on anI: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 3443, local: 3442)
+tenna path 0: ifft: 13.49, phase_slope: 16.33, rtt: 11.55 meters
+I: Latest distance estimates on antenna path 0: ifft: 13.55, phase_slope: 16.54, rtt: 11.94 meters
+I: Latest distance estimates on antenna path 0: ifft: 13.71, phase_slope: 16.45, rtt: 11.55 meters
+I: Latest distance estimates on antenna path 0: ifft: 13.71, phase_slope: 16.45, rtt: 10.66 meters
+I: Latest distance estimates on antenna path 0: ifft: 13.56, phase_slope: 16.54, rtt: 10.66 meters
+I: Latest distance estimates on antenna path 0: ifft: 13.66, phase_slope: 16.56, rtt: 10.66 meters
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: Latest distance estimates on antenna path 0: ifft: 13.56, phase_slope: 16.64, rtt: 10.66 meters
+I: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 3450, local: 3451)
+W: All subevents in ranging counter 3451 were aborted
+I: Latest distance estimates on antenna path 0: ifft: 13.59, phase_slope: 16.73, rtt: 10.92 meters
+I: Latest distance estimates on antenna path 0: ifft: 13.56, phase_slope: 16.73, rtt: 10.66 meters
+I: Latest distance estimates on antenna path 0: ifft: 13.56, phase_slope: 16.73, rtt: 10.92 meters
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: Latest distance estimates on aI: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 3456, local: 3455)
+ntenna path 0: ifft: 13.56, phase_slope: 16.64, rtt: 10.66 meters
+I: Latest distance estimates on antenna path 0: ifft: 13.54, phase_slope: 16.66, rtt: 10.92 meters
+I: Latest distance estimates on antenna path 0: ifft: 13.53, phase_slope: 16.66, rtt: 10.98 meters
+I: Latest distance estimates on antenna path 0: ifft: 13.50, phase_slope: 16.64, rtt: 11.02 meters
+I: Latest distance estimates on antenna path 0: ifft: 13.50, phase_slope: 16.55, rtt: 11.50 meters
+I: Latest distance estimates on antenna path 0: ifft: 13.49, phase_slope: 16.50, rtt: 11.50 meters
+I: Latest distance estimates on antenna path 0: ifft: 13.49, phase_slope: 16.48, rtt: 11.50 meters
+I: Latest distance estimates on antenna path 0: ifft: 13.49, phase_slope: 16.50, rtt: 11.50 meters
+I: Latest distance estimates on antenna path 0: ifft: 13.50, phase_slope: 16.48, rtt: 11.50 meters
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: Latest distance estimates on antI: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 3466, local: 3465)
+enna path 0: ifft: 13.49, phase_slope: 16.48, rtt: 12.42 meters
+I: Latest distance estimates on antenna path 0: ifft: 13.52, phase_slope: 16.41, rtt: 12.42 meters
+I: Latest distance estimates on antenna path 0: ifft: 13.52, phase_slope: 16.41, rtt: 12.19 meters
+I: Latest distance estimates on antenna path 0: ifft: 13.53, phase_slope: 16.41, rtt: 12.19 meters
+I: Latest distance estimates on antenna path 0: ifft: 13.53, phase_slope: 16.39, rtt: 12.38 meters
+I: Latest distance estimates on antenna path 0: ifft: 13.53, phase_slope: 16.39, rtt: 12.38 meters
+I: Latest distance estimates on antenna path 0: ifft: 13.53, phase_slope: 16.39, rtt: 12.38 meters
+I: Latest distance estimates on antenna path 0: ifft: 13.53, phase_slope: 16.34, rtt: 12.38 meters
+I: Latest distance estimates on antenna path 0: ifft: 13.61, phase_slope: 16.39, rtt: 12.38 meters
+I: Latest distance estimates on antenna path 0: ifft: 13.61, phase_slope: 16.39, rtt: 12.19 meters
+I: Latest distance estimates on antenna path 0: ifft: 13.61, phase_slope: 16.27, rtt: 12.19 meters
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: Latest distance estimates on aI: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 3478, local: 3477)
+ntenna path 0: ifft: 13.58, phase_slope: 16.27, rtt: 11.75 meters
+I: Latest distance estimates on antenna path 0: ifft: 13.55, phase_slope: 16.39, rtt: 9.88 meters
+I: Latest distance estimates on antenna path 0: ifft: 13.55, phase_slope: 16.41, rtt: 9.74 meters
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: Latest distance estimates on aI: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 3482, local: 3481)
+ntenna path 0: ifft: 13.55, phase_slope: 16.55, rtt: 9.88 meters
+I: Latest distance estimates on antenna path 0: ifft: 13.52, phase_slope: 16.55, rtt: 9.52 meters
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: Latest distance estimates on anI: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 3485, local: 3484)
+tenna path 0: ifft: 13.52, phase_slope: 16.63, rtt: 9.88 meters
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: Latest distance estimates on anI: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 3487, local: 3486)
+tenna path 0: ifft: 13.52, phase_slope: 16.55, rtt: 9.88 meters
+I: Latest distance estimates on antenna path 0: ifft: 13.52, phase_slope: 16.55, rtt: 9.88 meters
+I: Latest distance estimates on antenna path 0: ifft: 13.52, phase_slope: 16.55, rtt: 10.20 meters
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: Latest distance estimates on antenna path 0: ifft: 13.50, phase_slope: 16.55, rtt: 10.20 meters
+I: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 3491, local: 3490)
+I: Latest distance estimates on antenna path 0: ifft: 13.52, phase_slope: 16.49, rtt: 12.19 meters
+I: Latest distance estimates on antenna path 0: ifft: 13.54, phase_slope: 16.49, rtt: 12.19 meters
+I: Latest distance estimates on antenna path 0: ifft: 13.54, phase_slope: 16.47, rtt: 12.19 meters
+I: Latest distance estimates on antenna path 0: ifft: 13.54, phase_slope: 16.44, rtt: 12.19 meters
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: Latest distance estimates on antI: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 3497, local: 3496)
+enna path 0: ifft: 13.54, phase_slope: 16.43, rtt: 11.86 meters
+I: Latest distance estimates on antenna path 0: ifft: 13.53, phase_slope: 16.43, rtt: 11.86 meters
+I: Latest distance estimates on antenna path 0: ifft: 13.53, phase_slope: 16.44, rtt: 11.86 meters
+I: Latest distance estimates on antenna path 0: ifft: 13.52, phase_slope: 16.47, rtt: 11.33 meters
+I: Latest distance estimates on antenna path 0: ifft: 13.52, phase_slope: 16.47, rtt: 11.33 meters
+I: Latest distance estimates on antenna path 0: ifft: 13.52, phase_slope: 16.47, rtt: 10.97 meters
+I: Latest distance estimates on antenna path 0: ifft: 13.52, phase_slope: 16.48, rtt: 10.97 meters
+I: Latest distance estimates on antenna path 0: ifft: 13.51, phase_slope: 16.55, rtt: 10.67 meters
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: Latest distance estimates on antI: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 3506, local: 3505)
+enna path 0: ifft: 13.50, phase_slope: 16.55, rtt: 10.97 meters
+I: Latest distance estimates on antenna path 0: ifft: 13.50, phase_slope: 16.67, rtt: 10.67 meters
+I: Latest distance estimates on antenna path 0: ifft: 13.50, phase_slope: 16.68, rtt: 10.67 meters
+I: Latest distance estimates on antenna path 0: ifft: 13.52, phase_slope: 16.68, rtt: 10.67 meters
+I: Latest distance estimates on antenna path 0: ifft: 13.54, phase_slope: 16.68, rtt: 10.97 meters
+I: Latest distance estimates on antenna path 0: ifft: 13.54, phase_slope: 16.67, rtt: 10.99 meters
+I: Latest distance estimates on antenna path 0: ifft: 13.50, phase_slope: 16.68, rtt: 11.07 meters
+I: Latest distance estimates on antenna path 0: ifft: 13.54, phase_slope: 16.67, rtt: 11.07 meters
+I: Latest distance estimates on antenna path 0: ifft: 13.54, phase_slope: 16.52, rtt: 11.89 meters
+I: Latest distance estimates on antenna path 0: ifft: 13.54, phase_slope: 16.52, rtt: 11.89 meters
+I: Latest distance estimates on antenna path 0: ifft: 13.54, phase_slope: 16.44, rtt: 11.89 meters
+I: Latest distance estimates on antenna path 0: ifft: 13.52, phase_slope: 16.44, rtt: 12.29 meters
+I: Latest distance estimates on antenna path 0: ifft: 13.52, phase_slope: 16.44, rtt: 12.82 meters
+I: Latest distance estimates on antenna path 0: ifft: 13.47, phase_slope: 16.52, rtt: 12.29 meters
+I: Latest distance estimates on antenna path 0: ifft: 13.48, phase_slope: 16.52, rtt: 12.92 meters
+I: Latest distance estimates on antenna path 0: ifft: 13.52, phase_slope: 16.52, rtt: 13.00 meters
+I: Latest distance estimates on antenna path 0: ifft: 13.52, phase_slope: 16.50, rtt: 13.00 meters
+I: Latest distance estimates on antenna path 0: ifft: 13.52, phase_slope: 16.57, rtt: 12.53 meters
+I: Latest distance estimates on antenna path 0: ifft: 13.52, phase_slope: 16.57, rtt: 13.00 meters
+I: Latest distance estimates on antenna path 0: ifft: 13.52, phase_slope: 16.62, rtt: 13.07 meters
+I: Latest distance estimates on antenna path 0: ifft: 13.52, phase_slope: 16.57, rtt: 13.00 meters
+I: Latest distance estimates on antenna path 0: ifft: 13.52, phase_slope: 16.57, rtt: 12.53 meters
+I: Latest distance estimates on antenna path 0: ifft: 13.53, phase_slope: 16.51, rtt: 12.53 meters
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: Latest distance estimates on antenna path 0: ifft: 13.61, phase_slope: 16.57, rtt: 12.53 meters
+I: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 3530, local: 3531)
+W: All subevents in ranging counter 3531 were aborted
+I: Latest distance estimates on antenna path 0: ifft: 13.53, phase_slope: 16.57, rtt: 12.53 meters
+I: Latest distance estimates on antenna path 0: ifft: 13.52, phase_slope: 16.59, rtt: 12.87 meters
+I: Latest distance estimates on antenna path 0: ifft: 13.52, phase_slope: 16.62, rtt: 12.87 meters
+I: Latest distance estimates on antenna path 0: ifft: 13.50, phase_slope: 16.59, rtt: 12.34 meters
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: Latest distance estimates on anI: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 3537, local: 3536)
+tenna path 0: ifft: 13.53, phase_slope: 16.51, rtt: 12.34 meters
+I: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 3538, local: 3539)
+W: All subevents in ranging counter 3539 were aborted
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: Latest distance estimates on antenna path 0: ifI: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 3541, local: 3540)
+ft: 13.50, phase_slope: 16.51, rtt: 12.34 meters
+I: Latest distance estimates on antenna path 0: ifft: 13.49, phase_slope: 16.51, rtt: 12.34 meters
+I: Latest distance estimates on antenna path 0: ifft: 13.47, phase_slope: 16.51, rtt: 12.49 meters
+I: Latest distance estimates on antenna path 0: ifft: 13.47, phase_slope: 16.51, rtt: 12.34 meters
+I: Latest distance estimates on antenna path 0: ifft: 13.44, phase_slope: 16.51, rtt: 12.34 meters
+I: Latest distance estimates on antenna path 0: ifft: 13.43, phase_slope: 16.51, rtt: 12.34 meters
+I: Latest distance estimates on antenna path 0: ifft: 13.41, phase_slope: 16.49, rtt: 12.34 meters
+I: Latest distance estimates on antenna path 0: ifft: 13.37, phase_slope: 16.50, rtt: 12.39 meters
+I: Latest distance estimates on antenna path 0: ifft: 13.37, phase_slope: 16.51, rtt: 11.95 meters
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: Latest distance estimates on antenna path 0: ifft: 13.36, phase_slope: 16.58, rtt: 11.95 meters
+I: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 3551, local: 3552)
+I: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 3552, local: 3553)
+I: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 3553, local: 3554)
+W: All subevents in ranging counter 3554 were aborted
+I: Latest distance estimates on antenna path 0: ifft: 13.36, phase_slope: 16.58, rtt: 12.39 meters
+I: Latest distance estimates on antenna path 0: ifft: 13.37, phase_slope: 16.60, rtt: 12.18 meters
+I: Latest distance estimates on antenna path 0: ifft: 13.36, phase_slope: 16.58, rtt: 12.39 meters
+I: Latest distance estimates on antenna path 0: ifft: 13.37, phase_slope: 16.58, rtt: 12.18 meters
+I: Latest distance estimates on antenna path 0: ifft: 13.36, phase_slope: 16.57, rtt: 12.18 meters
+I: Latest distance estimates on antenna path 0: ifft: 13.35, phase_slope: 16.65, rtt: 12.18 meters
+I: Latest distance estimates on antenna path 0: ifft: 13.37, phase_slope: 16.66, rtt: 12.05 meters
+I: Latest distance estimates on antenna path 0: ifft: 13.39, phase_slope: 16.66, rtt: 12.18 meters
+I: Dropped subevent results. Waiting for ranging data from peer.
+W: All subevents in ranging counter 3563 were aborted
+I: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 3564, local: 3565)
+W: All subevents in ranging counter 3565 were aborted
+I: Latest distance estimates on antenna path 0: ifft: 13.40, phase_slope: 16.65, rtt: 12.18 meters
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: Latest distance estimates on antenna path 0: iI: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 3568, local: 3567)
+fft: 13.42, phase_slope: 16.70, rtt: 12.18 meters
+I: Latest distance estimates on antenna path 0: ifft: 13.45, phase_slope: 16.70, rtt: 12.67 meters
+I: Latest distance estimates on antenna path 0: ifft: 13.45, phase_slope: 16.70, rtt: 12.05 meters
+I: Latest distance estimates on antenna path 0: ifft: 13.45, phase_slope: 16.70, rtt: 11.39 meters
+I: Latest distance estimates on antenna path 0: ifft: 13.46, phase_slope: 16.70, rtt: 11.21 meters
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: Latest distance estimates on antenna path 0: ifft: 13.48, phase_slope: 16.70, rtt: 11.39 meters
+I: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 3574, local: 3575)
+W: All subevents in ranging counter 3575 were aborted
+I: Latest distance estimates on antenna path 0: ifft: 13.48, phase_slope: 16.59, rtt: 11.83 meters
+I: Latest distance estimates on antenna path 0: ifft: 13.48, phase_slope: 16.52, rtt: 11.39 meters
+I: Latest distance estimates on antenna path 0: ifft: 13.48, phase_slope: 16.52, rtt: 11.21 meters
+I: Latest distance estimates on antenna path 0: ifft: 13.48, phase_slope: 16.48, rtt: 10.90 meters
+I: Latest distance estimates on antenna path 0: ifft: 13.48, phase_slope: 16.45, rtt: 10.90 meters
+I: Latest distance estimates on antenna path 0: ifft: 13.50, phase_slope: 16.43, rtt: 11.21 meters
+I: Latest distance estimates on antenna path 0: ifft: 13.50, phase_slope: 16.43, rtt: 11.83 meters
+I: Latest distance estimates on antenna path 0: ifft: 13.51, phase_slope: 16.43, rtt: 11.87 meters
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: Latest distance estimates on antenna path 0: ifft: 13.52, phase_slope: 16.40, rtt: 11.87 meters
+I: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 3585, local: 3586)
+I: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 3586, local: 3587)
+W: All subevents in ranging counter 3587 were aborted
+I: Latest distance estimates on antenna path 0: ifft: 13.52, phase_slope: 16.40, rtt: 11.63 meters
+I: Latest distance estimates on antenna path 0: ifft: 13.52, phase_slope: 16.40, rtt: 12.20 meters
+I: Latest distance estimates on antenna path 0: ifft: 13.52, phase_slope: 16.34, rtt: 12.69 meters
+I: Latest distance estimates on antenna path 0: ifft: 13.52, phase_slope: 16.40, rtt: 12.69 meters
+I: Latest distance estimates on antenna path 0: ifft: 13.52, phase_slope: 16.33, rtt: 12.69 meters
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: Latest distance estimates on antenna path 0: ifft: 13.52, phase_slope: 16.25, rtt: 11.90 meters
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 3594, local: 3595)
+W: All subevents in ranging counter 3595 were aborted
+I: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 3596, local: 3595)
+I: Latest distance estimates on antenna path 0: ifft: 13.52, phase_slope: 16.25, rtt: 11.63 meters
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: Latest distance estimates on antI: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 3599, local: 3598)
+enna path 0: ifft: 13.52, phase_slope: 16.33, rtt: 11.63 meters
+I: Latest distance estimates on antenna path 0: ifft: 13.53, phase_slope: 16.25, rtt: 11.63 meters
+I: Latest distance estimates on antenna path 0: ifft: 13.53, phase_slope: 16.24, rtt: 11.90 meters
+I: Latest distance estimates on antenna path 0: ifft: 13.52, phase_slope: 16.24, rtt: 10.57 meters
+I: Latest distance estimates on antenna path 0: ifft: 13.54, phase_slope: 16.24, rtt: 10.57 meters
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: Latest distance estimates on antI: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 3605, local: 3604)
+enna path 0: ifft: 13.54, phase_slope: 16.23, rtt: 10.48 meters
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: Latest distance estimates on antI: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 3607, local: 3606)
+enna path 0: ifft: 13.53, phase_slope: 16.23, rtt: 10.48 meters
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: Latest distance estimates on antenna path 0: ifft: 13.52, phase_slope: 16.23, rtt: 10.48 meters
+I: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 3609, local: 3608)
+I: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 3610, local: 3608)
+I: Latest distance estimates on antenna path 0: ifft: 13.52, phase_slope: 16.23, rtt: 10.48 meters
+I: Latest distance estimates on antenna path 0: ifft: 13.47, phase_slope: 16.23, rtt: 10.48 meters
+I: Latest distance estimates on antenna path 0: ifft: 13.47, phase_slope: 16.23, rtt: 12.30 meters
+I: Latest distance estimates on antenna path 0: ifft: 13.47, phase_slope: 16.23, rtt: 10.48 meters
+I: Latest distance estimates on antenna path 0: ifft: 13.52, phase_slope: 16.15, rtt: 10.48 meters
+I: Latest distance estimates on antenna path 0: ifft: 13.52, phase_slope: 16.03, rtt: 10.32 meters
+W: All subevents in ranging counter 3617 were aborted
+I: Latest distance estimates on antenna path 0: ifft: 13.53, phase_slope: 16.03, rtt: 10.32 meters
+I: Latest distance estimates on antenna path 0: ifft: 13.53, phase_slope: 16.01, rtt: 9.46 meters
+I: Latest distance estimates on antenna path 0: ifft: 13.65, phase_slope: 15.88, rtt: 9.23 meters
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: Latest distance estimates on antenna path 0: ifft: 13.72, phase_slope: 15.86, rtt: 10.32 meters
+I: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 3622, local: 3623)
+W: All subevents in ranging counter 3623 were aborted
+I: Latest distance estimates on antenna path 0: ifft: 13.76, phase_slope: 15.86, rtt: 10.03 meters
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: Latest distance estimates on antI: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 3626, local: 3625)
+enna path 0: ifft: 13.76, phase_slope: 15.86, rtt: 10.03 meters
+I: Latest distance estimates on antenna path 0: ifft: 13.76, phase_slope: 15.86, rtt: 10.03 meters
+I: Latest distance estimates on antenna path 0: ifft: 13.76, phase_slope: 15.88, rtt: 10.03 meters
+W: All subevents in ranging counter 3629 were aborted
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: Latest distance estimates on anI: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 3631, local: 3630)
+tenna path 0: ifft: 13.76, phase_slope: 16.02, rtt: 9.42 meters
+I: Latest distance estimates on antenna path 0: ifft: 13.76, phase_slope: 16.07, rtt: 9.42 meters
+I: Latest distance estimates on antenna path 0: ifft: 13.76, phase_slope: 16.08, rtt: 10.03 meters
+I: Latest distance estimates on antenna path 0: ifft: 13.76, phase_slope: 16.11, rtt: 10.03 meters
+I: Latest distance estimates on antenna path 0: ifft: 13.76, phase_slope: 16.21, rtt: 10.03 meters
+I: Latest distance estimates on antenna path 0: ifft: 13.70, phase_slope: 16.24, rtt: 12.13 meters
+I: Latest distance estimates on antenna path 0: ifft: 13.45, phase_slope: 16.27, rtt: 12.13 meters
+I: Latest distance estimates on antenna path 0: ifft: 13.37, phase_slope: 16.34, rtt: 12.13 meters
+I: Latest distance estimates on antenna path 0: ifft: 13.33, phase_slope: 16.34, rtt: 12.43 meters
+I: Latest distance estimates on antenna path 0: ifft: 13.33, phase_slope: 16.34, rtt: 12.43 meters
+I: Latest distance estimates on antenna path 0: ifft: 13.33, phase_slope: 16.27, rtt: 12.43 meters
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: Latest distance estimates on anI: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 3643, local: 3642)
+tenna path 0: ifft: 13.33, phase_slope: 16.21, rtt: 12.43 meters
+I: Latest distance estimates on antenna path 0: ifft: 13.37, phase_slope: 16.27, rtt: 12.60 meters
+I: Latest distance estimates on antenna path 0: ifft: 13.61, phase_slope: 16.20, rtt: 12.43 meters
+I: Latest distance estimates on antenna path 0: ifft: 13.76, phase_slope: 16.12, rtt: 12.35 meters
+I: Latest distance estimates on antenna path 0: ifft: 13.76, phase_slope: 16.05, rtt: 12.27 meters
+I: Latest distance estimates on antenna path 0: ifft: 13.76, phase_slope: 16.05, rtt: 12.27 meters
+W: All subevents in ranging counter 3649 were aborted
+I: Latest distance estimates on antenna path 0: ifft: 13.76, phase_slope: 16.05, rtt: 11.24 meters
+I: Latest distance estimates on antenna path 0: ifft: 13.76, phase_slope: 16.05, rtt: 11.24 meters
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: Latest distance estimates on anI: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 3653, local: 3652)
+tenna path 0: ifft: 13.76, phase_slope: 15.97, rtt: 10.09 meters
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: Latest distance estimates on antenna path 0: ifft: 13.76, phase_slope: 16.09, rtt: 10.09 meters
+I: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 3655, local: 3656)
+W: All subevents in ranging counter 3656 were aborted
+I: Latest distance estimates on antenna path 0: ifft: 13.63, phase_slope: 16.09, rtt: 10.09 meters
+I: Latest distance estimates on antenna path 0: ifft: 13.62, phase_slope: 16.09, rtt: 10.11 meters
+I: Latest distance estimates on antenna path 0: ifft: 13.62, phase_slope: 16.18, rtt: 10.11 meters
+I: Latest distance estimates on antenna path 0: ifft: 13.45, phase_slope: 16.18, rtt: 10.11 meters
+I: Latest distance estimates on antenna path 0: ifft: 13.34, phase_slope: 16.18, rtt: 10.40 meters
+I: Latest distance estimates on antenna path 0: ifft: 13.31, phase_slope: 16.16, rtt: 11.31 meters
+I: Latest distance estimates on antenna path 0: ifft: 13.23, phase_slope: 16.18, rtt: 11.58 meters
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: Latest distance estimates on antenna path 0: ifI: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 3665, local: 3664)
+ft: 13.19, phase_slope: 16.27, rtt: 12.05 meters
+I: Latest distance estimates on antenna path 0: ifft: 13.19, phase_slope: 16.27, rtt: 12.05 meters
+I: Latest distance estimates on antenna path 0: ifft: 13.19, phase_slope: 16.18, rtt: 12.05 meters
+I: Latest distance estimates on antenna path 0: ifft: 13.19, phase_slope: 16.18, rtt: 12.95 meters
+I: Latest distance estimates on antenna path 0: ifft: 13.19, phase_slope: 16.18, rtt: 12.14 meters
+I: Latest distance estimates on antenna path 0: ifft: 13.54, phase_slope: 16.18, rtt: 12.55 meters
+I: Latest distance estimates on antenna path 0: ifft: 13.57, phase_slope: 16.13, rtt: 12.14 meters
+I: Latest distance estimates on antenna path 0: ifft: 13.61, phase_slope: 16.13, rtt: 12.14 meters
+W: All subevents in ranging counter 3673 were aborted
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: Latest distance estimates on antenna path 0: ifft: 13.63, phase_slope: 16.06, rtt: 12.14 meters
+I: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 3675, local: 3674)
+I: Latest distance estimates on antenna path 0: ifft: 13.63, phase_slope: 16.06, rtt: 11.51 meters
+
+Terminating...
+Thanks for using picocom

@@ -1,0 +1,961 @@
+picocom v3.1
+
+port is        : /dev/ttyACM0
+flowcontrol    : none
+baudrate is    : 115200
+parity is      : none
+databits are   : 8
+stopbits are   : 1
+escape is      : C-a
+local echo is  : no
+noinit is      : no
+noreset is     : no
+hangup is      : no
+nolock is      : no
+send_cmd is    : sz -vv
+receive_cmd is : rz -vv -E
+imap is        : 
+omap is        : 
+emap is        : crcrlf,delbs,
+logfile is     : none
+initstring     : none
+exit_after is  : not set
+exit is        : no
+
+Type [C-a] [C-h] to see available commands
+Terminal ready
+I: 17843 DISTANCE: 16.688 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: 17844 DISTANCE: 16.688 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: 17845 DISTANCE: 16.605 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: 17846 DISTANCE: 16.688 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: 17847 DISTANCE: 16.688 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: 17848 DISTANCE: 16.688 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: 17849 DISTANCE: 16.702 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: 17850 DISTANCE: 16.750 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: 17851 DISTANCE: 16.756 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: 17852 DISTANCE: 16.750 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: 17853 DISTANCE: 16.770 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: 17854 DISTANCE: 16.771 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: 17855 DISTANCE: 16.794 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: 17856 DISTANCE: 16.771 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: 17857 DISTANCE: 16.794 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: 17858 DISTANCE: 16.831 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: 17859 DISTANCE: 16.831 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: 17860 DISTANCE: 16.688 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: 17861 DISTANCE: 16.688 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: 17862 DISTANCE: 16.740 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: 17863 DISTANCE: 16.740 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: 17864 DISTANCE: 16.704 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: 17865 DISTANCE: 16.689 m HDG: -2.58 MOV: 0
+I: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 2823, local: 2822)
+I: HDG: -2.58 MOV: 0
+I: 17866 DISTANCE: 16.704 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: 17867 DISTANCE: 16.689 m HDG: -2.58 MOV: 0
+I: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 2826, local: 2825)
+I: HDG: -2.58 MOV: 0
+I: 17868 DISTANCE: 16.712 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: 17869 DISTANCE: 16.712 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: 17870 DISTANCE: 16.712 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: 17871 DISTANCE: 16.688 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: 17872 DISTANCE: 16.688 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: 17873 DISTANCE: 16.688 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: 17874 DISTANCE: 16.688 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: 17875 DISTANCE: 16.688 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: HDG: -2.58 MOV: 0
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: 17876 DISTANCE: 16.688 m HDG: -2.58 MOV: 0
+I: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 2836, local: 2835)
+I: HDG: -2.58 MOV: 0
+I: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 2837, local: 2838)
+W: Local step data appears malformed.
+I: 17877 DISTANCE: 16.541 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: 17878 DISTANCE: 16.541 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: 17879 DISTANCE: 16.593 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: 17880 DISTANCE: 16.688 m HDG: -2.58 MOV: 0
+I: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 2842, local: 2841)
+I: HDG: -2.58 MOV: 0
+I: 17881 DISTANCE: 16.688 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: 17882 DISTANCE: 16.688 m HDG: -2.58 MOV: 0
+I: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 2845, local: 2844)
+I: HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: 17883 DISTANCE: 16.688 m HDG: -2.58 MOV: 0
+I: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 2847, local: 2846)
+I: HDG: -2.58 MOV: 0
+I: 17884 DISTANCE: 16.688 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: 17885 DISTANCE: 16.598 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: 17886 DISTANCE: 16.598 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: 17887 DISTANCE: 16.688 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: 17888 DISTANCE: 16.688 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: 17889 DISTANCE: 16.688 m HDG: -2.58 MOV: 0
+I: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 2854, local: 2853)
+I: HDG: -2.58 MOV: 0
+I: 17890 DISTANCE: 16.688 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: 17891 DISTANCE: 16.688 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: 17892 DISTANCE: 16.688 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: 17893 DISTANCE: 16.688 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: 17894 DISTANCE: 16.688 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: 17895 DISTANCE: 16.688 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: 17896 DISTANCE: 16.813 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: 17897 DISTANCE: 16.688 m HDG: -2.58 MOV: 0
+I: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 2863, local: 2862)
+I: HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: 17898 DISTANCE: 16.765 m HDG: -2.58 MOV: 0
+I: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 2865, local: 2864)
+I: HDG: -2.58 MOV: 0
+I: 17899 DISTANCE: 16.688 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: 17900 DISTANCE: 16.765 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: 17901 DISTANCE: 16.789 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: 17902 DISTANCE: 16.806 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: 17903 DISTANCE: 16.811 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: 17904 DISTANCE: 16.811 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: 17905 DISTANCE: 16.688 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: 17906 DISTANCE: 16.688 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: 17907 DISTANCE: 16.688 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: 17908 DISTANCE: 16.688 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: 17909 DISTANCE: 16.688 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: 17910 DISTANCE: 16.688 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: 17911 DISTANCE: 16.688 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: 17912 DISTANCE: 16.688 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: 17913 DISTANCE: 16.688 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: 17914 DISTANCE: 16.688 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: 17915 DISTANCE: 16.787 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: 17916 DISTANCE: 16.688 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: 17917 DISTANCE: 16.758 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: 17918 DISTANCE: 16.688 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: 17919 DISTANCE: 16.688 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: 17920 DISTANCE: 16.688 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: 17921 DISTANCE: 16.752 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: 17922 DISTANCE: 16.793 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: 17923 DISTANCE: 16.752 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: 17924 DISTANCE: 16.739 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: 17925 DISTANCE: 16.737 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: 17926 DISTANCE: 16.739 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: 17927 DISTANCE: 16.688 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: 17928 DISTANCE: 16.688 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: 17929 DISTANCE: 16.688 m HDG: -2.58 MOV: 0
+I: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 2897, local: 2896)
+I: HDG: -2.58 MOV: 0
+I: 17930 DISTANCE: 16.688 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: 17931 DISTANCE: 16.688 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: 17932 DISTANCE: 16.771 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: 17933 DISTANCE: 16.773 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: 17934 DISTANCE: 16.830 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: 17935 DISTANCE: 16.887 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: 17936 DISTANCE: 16.887 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: 17937 DISTANCE: 16.931 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: 17938 DISTANCE: 16.688 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: 17939 DISTANCE: 16.757 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: 17940 DISTANCE: 16.757 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: 17941 DISTANCE: 16.757 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: 17942 DISTANCE: 16.775 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: 17943 DISTANCE: 16.775 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: 17944 DISTANCE: 16.775 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: 17945 DISTANCE: 16.747 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: 17946 DISTANCE: 16.735 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: 17947 DISTANCE: 16.735 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: 17948 DISTANCE: 16.785 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: 17949 DISTANCE: 16.785 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: 17950 DISTANCE: 16.785 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: 17951 DISTANCE: 16.778 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: 17952 DISTANCE: 16.778 m HDG: -2.58 MOV: 0
+I: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 2921, local: 2920)
+I: HDG: -2.58 MOV: 0
+I: 17953 DISTANCE: 16.774 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: 17954 DISTANCE: 16.765 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: 17955 DISTANCE: 16.765 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: 17956 DISTANCE: 16.765 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: 17957 DISTANCE: 16.794 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: 17958 DISTANCE: 16.794 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: 17959 DISTANCE: 16.801 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: 17960 DISTANCE: 16.781 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: 17961 DISTANCE: 16.773 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: 17962 DISTANCE: 16.773 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: 17963 DISTANCE: 16.773 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: 17964 DISTANCE: 16.819 m HDG: -2.58 MOV: 0
+I: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 2934, local: 2933)
+I: HDG: -2.58 MOV: 0
+I: 17965 DISTANCE: 16.739 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: 17966 DISTANCE: 16.813 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: 17967 DISTANCE: 16.738 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: 17968 DISTANCE: 16.743 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: 17969 DISTANCE: 16.743 m HDG: -2.58 MOV: 0
+I: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 2940, local: 2939)
+I: HDG: -2.58 MOV: 0
+I: 17970 DISTANCE: 16.800 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: 17971 DISTANCE: 16.800 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: 17972 DISTANCE: 16.755 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: 17973 DISTANCE: 16.755 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: 17974 DISTANCE: 16.810 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: 17975 DISTANCE: 16.810 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: 17976 DISTANCE: 16.773 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: 17977 DISTANCE: 16.773 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: 17978 DISTANCE: 16.679 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: 17979 DISTANCE: 16.813 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: 17980 DISTANCE: 16.688 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: 17981 DISTANCE: 16.688 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: 17982 DISTANCE: 16.688 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: 17983 DISTANCE: 16.765 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: 17984 DISTANCE: 16.891 m HDG: -2.58 MOV: 0
+I: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 2956, local: 2955)
+I: HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: 17985 DISTANCE: 16.765 m HDG: -2.58 MOV: 0
+I: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 2958, local: 2957)
+I: HDG: -2.58 MOV: 0
+I: 17986 DISTANCE: 16.688 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: 17987 DISTANCE: 16.688 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: 17988 DISTANCE: 16.395 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: HDG: -2.58 MOV: 0
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: 17989 DISTANCE: 16.395 m HDG: -2.58 MOV: 0
+I: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 2963, local: 2962)
+I: HDG: -2.58 MOV: 0
+I: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 2964, local: 2965)
+W: Local step data appears malformed.
+I: 17990 DISTANCE: 16.591 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: 17991 DISTANCE: 16.591 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: 17992 DISTANCE: 16.395 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: 17993 DISTANCE: 16.395 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: 17994 DISTANCE: 16.688 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: 17995 DISTANCE: 16.688 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: 17996 DISTANCE: 16.808 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: 17997 DISTANCE: 16.670 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: 17998 DISTANCE: 16.765 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: 17999 DISTANCE: 16.673 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: 18000 DISTANCE: 16.765 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: 18001 DISTANCE: 16.673 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: 18002 DISTANCE: 16.461 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: 18003 DISTANCE: 16.461 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: 18004 DISTANCE: 16.395 m HDG: -2.58 MOV: 0
+I: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 2980, local: 2979)
+I: HDG: -2.58 MOV: 0
+I: 18005 DISTANCE: 16.688 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: 18006 DISTANCE: 16.786 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: 18007 DISTANCE: 16.786 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: 18008 DISTANCE: 16.547 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: 18009 DISTANCE: 16.547 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: 18010 DISTANCE: 16.547 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: 18011 DISTANCE: 16.691 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: 18012 DISTANCE: 16.693 m HDG: -2.58 MOV: 0
+I: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 2989, local: 2988)
+I: HDG: -2.58 MOV: 0
+I: 18013 DISTANCE: 16.725 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: 18014 DISTANCE: 16.739 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: 18015 DISTANCE: 16.739 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: 18016 DISTANCE: 16.688 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: 18017 DISTANCE: 16.688 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: 18018 DISTANCE: 16.712 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: 18019 DISTANCE: 16.734 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: 18020 DISTANCE: 16.770 m HDG: -2.58 MOV: 0
+I: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 2998, local: 2997)
+I: HDG: -2.58 MOV: 0
+I: 18021 DISTANCE: 16.779 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: 18022 DISTANCE: 16.770 m HDG: -2.58 MOV: 0
+I: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 3001, local: 3000)
+I: HDG: -2.58 MOV: 0
+I: 18023 DISTANCE: 16.395 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: 18024 DISTANCE: 16.395 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: 18025 DISTANCE: 16.611 m HDG: -2.58 MOV: 0
+I: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 3005, local: 3004)
+I: HDG: -2.58 MOV: 0
+I: 18026 DISTANCE: 16.611 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: 18027 DISTANCE: 16.611 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: 18028 DISTANCE: 16.641 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: 18029 DISTANCE: 16.704 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: 18030 DISTANCE: 16.732 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: 18031 DISTANCE: 16.732 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: 18032 DISTANCE: 16.695 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: 18033 DISTANCE: 16.695 m HDG: -2.58 MOV: 0
+I: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 3014, local: 3013)
+I: HDG: -2.58 MOV: 0
+I: 18034 DISTANCE: 16.605 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: 18035 DISTANCE: 16.521 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: 18036 DISTANCE: 16.521 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: 18037 DISTANCE: 16.423 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: 18038 DISTANCE: 16.598 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: 18039 DISTANCE: 16.688 m HDG: -2.58 MOV: 0
+I: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 3021, local: 3020)
+I: HDG: -2.58 MOV: 0
+I: 18040 DISTANCE: 16.688 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: 18041 DISTANCE: 16.688 m HDG: -2.58 MOV: 0
+I: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 3024, local: 3023)
+I: HDG: -2.58 MOV: 0
+I: 18042 DISTANCE: 16.684 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: 18043 DISTANCE: 16.684 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: 18044 DISTANCE: 16.719 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: 18045 DISTANCE: 16.733 m HDG: -2.58 MOV: 0
+I: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 3029, local: 3028)
+I: HDG: -2.58 MOV: 0
+I: 18046 DISTANCE: 16.719 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: 18047 DISTANCE: 16.781 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: 18048 DISTANCE: 16.757 m HDG: -2.58 MOV: 0
+I: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 3033, local: 3032)
+I: HDG: -2.58 MOV: 0
+I: 18049 DISTANCE: 16.757 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: 18050 DISTANCE: 16.749 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: 18051 DISTANCE: 16.660 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: 18052 DISTANCE: 16.660 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: 18053 DISTANCE: 16.660 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: 18054 DISTANCE: 16.606 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: 18055 DISTANCE: 16.606 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: 18056 DISTANCE: 16.688 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: 18057 DISTANCE: 16.688 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: 18058 DISTANCE: 16.688 m HDG: -2.58 MOV: 0
+I: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 3044, local: 3043)
+I: HDG: -2.58 MOV: 0
+I: 18059 DISTANCE: 16.688 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: 18060 DISTANCE: 16.688 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: 18061 DISTANCE: 16.688 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: 18062 DISTANCE: 16.688 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: 18063 DISTANCE: 16.688 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: 18064 DISTANCE: 16.688 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: 18065 DISTANCE: 16.737 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: 18066 DISTANCE: 16.771 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: 18067 DISTANCE: 16.771 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: 18068 DISTANCE: 16.688 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: 18069 DISTANCE: 16.688 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: 18070 DISTANCE: 16.688 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: 18071 DISTANCE: 16.698 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: 18072 DISTANCE: 16.787 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: 18073 DISTANCE: 16.787 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: 18074 DISTANCE: 16.725 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: 18075 DISTANCE: 16.724 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: 18076 DISTANCE: 16.724 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: 18077 DISTANCE: 16.724 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: 18078 DISTANCE: 16.693 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: 18079 DISTANCE: 16.688 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: 18080 DISTANCE: 16.688 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: 18081 DISTANCE: 16.688 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: 18082 DISTANCE: 16.688 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: 18083 DISTANCE: 16.711 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: 18084 DISTANCE: 16.688 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: 18085 DISTANCE: 16.395 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: 18086 DISTANCE: 16.395 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: 18087 DISTANCE: 16.711 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: 18088 DISTANCE: 16.737 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: 18089 DISTANCE: 16.711 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: 18090 DISTANCE: 16.688 m HDG: -2.58 MOV: 0
+I: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 3077, local: 3076)
+I: HDG: -2.58 MOV: 0
+I: 18091 DISTANCE: 16.688 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: 18092 DISTANCE: 16.758 m HDG: -2.58 MOV: 0
+I: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 3080, local: 3079)
+I: HDG: -2.58 MOV: 0
+I: 18093 DISTANCE: 16.776 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: 18094 DISTANCE: 16.831 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: 18095 DISTANCE: 16.776 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: Dropped subevent results. Waiting for ranging data from peer.
+W: Local step data appears malformed.
+I: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 3085, local: 3084)
+I: HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: Dropped subevent results. Waiting for ranging data from peer.
+W: Local step data appears malformed.
+I: 18096 DISTANCE: 16.764 m HDG: -2.58 MOV: 0
+I: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 3087, local: 3086)
+I: HDG: -2.58 MOV: 0
+I: 18097 DISTANCE: 16.764 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: 18098 DISTANCE: 16.780 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: 18099 DISTANCE: 16.805 m HDG: -2.58 MOV: 0
+I: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 3091, local: 3090)
+I: HDG: -2.58 MOV: 0
+I: 18100 DISTANCE: 16.780 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: 18101 DISTANCE: 16.826 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: 18102 DISTANCE: 16.688 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: 18103 DISTANCE: 16.807 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: 18104 DISTANCE: 16.807 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: 18105 DISTANCE: 16.808 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: 18106 DISTANCE: 16.841 m HDG: -2.58 MOV: 0
+I: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 3099, local: 3098)
+I: HDG: -2.58 MOV: 0
+I: 18107 DISTANCE: 16.841 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: 18108 DISTANCE: 16.813 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: 18109 DISTANCE: 16.688 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: 18110 DISTANCE: 16.688 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: 18111 DISTANCE: 16.688 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: 18112 DISTANCE: 16.688 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: 18113 DISTANCE: 16.688 m HDG: -2.58 MOV: 0
+I: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 3107, local: 3106)
+I: HDG: -2.58 MOV: 0
+I: 18114 DISTANCE: 16.714 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: 18115 DISTANCE: 16.714 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: 18116 DISTANCE: 16.929 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: 18117 DISTANCE: 16.929 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: 18118 DISTANCE: 16.779 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: 18119 DISTANCE: 16.779 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: 18120 DISTANCE: 16.801 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: 18121 DISTANCE: 16.877 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: 18122 DISTANCE: 16.877 m HDG: -2.58 MOV: 0
+I: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 3117, local: 3116)
+I: HDG: -2.58 MOV: 0
+I: 18123 DISTANCE: 16.877 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: 18124 DISTANCE: 16.607 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: 18125 DISTANCE: 16.607 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: 18126 DISTANCE: 16.688 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: 18127 DISTANCE: 16.688 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: 18128 DISTANCE: 16.688 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: 18129 DISTANCE: 16.688 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: 18130 DISTANCE: 16.688 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: 18131 DISTANCE: 16.688 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: 18132 DISTANCE: 16.688 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: 18133 DISTANCE: 16.834 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: 18134 DISTANCE: 16.781 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: 18135 DISTANCE: 16.819 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: 18136 DISTANCE: 16.819 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: 18137 DISTANCE: 16.819 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: 18138 DISTANCE: 16.839 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: 18139 DISTANCE: 16.688 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: 18140 DISTANCE: 16.972 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: 18141 DISTANCE: 16.972 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: 18142 DISTANCE: 16.972 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: 18143 DISTANCE: 17.012 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: 18144 DISTANCE: 16.924 m HDG: -2.58 MOV: 0
+I: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 3140, local: 3139)
+I: HDG: -2.58 MOV: 0
+I: 18145 DISTANCE: 16.825 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: 18146 DISTANCE: 16.688 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: 18147 DISTANCE: 16.825 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: 18148 DISTANCE: 16.688 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: 18149 DISTANCE: 16.688 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: 18150 DISTANCE: 16.688 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: 18151 DISTANCE: 16.688 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: 18152 DISTANCE: 16.688 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: 18153 DISTANCE: 16.688 m HDG: -2.58 MOV: 0
+I: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 3150, local: 3149)
+I: HDG: -2.58 MOV: 0
+I: 18154 DISTANCE: 16.688 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: 18155 DISTANCE: 17.057 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: 18156 DISTANCE: 17.057 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: 18157 DISTANCE: 16.976 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: 18158 DISTANCE: 16.974 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: 18159 DISTANCE: 16.974 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: 18160 DISTANCE: 16.892 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: 18161 DISTANCE: 16.852 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: 18162 DISTANCE: 16.852 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: 18163 DISTANCE: 16.797 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: 18164 DISTANCE: 16.744 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: 18165 DISTANCE: 16.775 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: 18166 DISTANCE: 16.774 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: 18167 DISTANCE: 16.774 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: 18168 DISTANCE: 16.772 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: 18169 DISTANCE: 16.747 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: 18170 DISTANCE: 16.747 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: 18171 DISTANCE: 16.747 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: 18172 DISTANCE: 16.678 m HDG: -2.58 MOV: 0
+I: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 3170, local: 3169)
+I: HDG: -2.58 MOV: 0
+I: 18173 DISTANCE: 16.634 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: 18174 DISTANCE: 16.633 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: 18175 DISTANCE: 16.633 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: 18176 DISTANCE: 16.753 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: 18177 DISTANCE: 16.753 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: 18178 DISTANCE: 16.716 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: 18179 DISTANCE: 16.716 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: 18180 DISTANCE: 16.684 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: 18181 DISTANCE: 16.688 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: 18182 DISTANCE: 16.688 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: 18183 DISTANCE: 16.688 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: 18184 DISTANCE: 16.688 m HDG: -2.58 MOV: 0
+I: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 3183, local: 3182)
+I: HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: 18185 DISTANCE: 16.733 m HDG: -2.58 MOV: 0
+I: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 3185, local: 3184)
+I: HDG: -2.58 MOV: 0
+I: 18186 DISTANCE: 16.446 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: 18187 DISTANCE: 16.249 m HDG: -2.58 MOV: 0
+I: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 3188, local: 3187)
+I: HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: 18188 DISTANCE: 16.395 m HDG: -2.58 MOV: 0
+I: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 3190, local: 3189)
+I: HDG: -2.58 MOV: 0
+I: 18189 DISTANCE: 16.698 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: 18190 DISTANCE: 16.698 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: 18191 DISTANCE: 16.664 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: 18192 DISTANCE: 16.606 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: 18193 DISTANCE: 16.664 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: 18194 DISTANCE: 16.809 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: 18195 DISTANCE: 16.809 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: 18196 DISTANCE: 16.541 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: 18197 DISTANCE: 16.541 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: 18198 DISTANCE: 16.688 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: 18199 DISTANCE: 16.688 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: 18200 DISTANCE: 16.395 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: 18201 DISTANCE: 16.395 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: 18202 DISTANCE: 16.395 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: 18203 DISTANCE: 15.517 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: 18204 DISTANCE: 16.395 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: 18205 DISTANCE: 16.445 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: 18206 DISTANCE: 16.487 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: 18207 DISTANCE: 16.688 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: 18208 DISTANCE: 16.688 m HDG: -2.58 MOV: 0
+I: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 3211, local: 3210)
+I: HDG: -2.58 MOV: 0
+I: 18209 DISTANCE: 16.395 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: 18210 DISTANCE: 16.395 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: 18211 DISTANCE: 16.688 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: 18212 DISTANCE: 16.688 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: 18213 DISTANCE: 16.688 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: 18214 DISTANCE: 16.685 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: 18215 DISTANCE: 16.685 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: 18216 DISTANCE: 16.688 m HDG: -2.58 MOV: 0
+I: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 3220, local: 3219)
+I: HDG: -2.58 MOV: 0
+I: 18217 DISTANCE: 16.688 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: 18218 DISTANCE: 16.688 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: 18219 DISTANCE: 16.688 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: 18220 DISTANCE: 16.688 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: 18221 DISTANCE: 16.751 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: 18222 DISTANCE: 16.751 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: 18223 DISTANCE: 16.764 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: 18224 DISTANCE: 16.708 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: 18225 DISTANCE: 16.708 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: 18226 DISTANCE: 16.665 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: 18227 DISTANCE: 16.395 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: 18228 DISTANCE: 16.395 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 0
+I: 18229 DISTANCE: 16.395 m HDG: -2.58 MOV: 0
+I: HDG: -2.58 MOV: 1
+I: 18230 DISTANCE: 16.395 m HDG: -2.58 MOV: 1
+I: HDG: -2.58 MOV: 1
+I: 18231 DISTANCE: 16.395 m HDG: -2.58 MOV: 1
+I: HDG: -2.58 MOV: 1
+I: 18232 DISTANCE: 16.688 m HDG: -2.58 MOV: 1
+I: HDG: -2.57 MOV: 1
+I: 18233 DISTANCE: 16.688 m HDG: -2.57 MOV: 1
+I: HDG: -2.57 MOV: 1
+I: 18234 DISTANCE: 16.688 m HDG: -2.57 MOV: 1
+I: HDG: -2.57 MOV: 1
+I: HDG: -2.57 MOV: 1
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: 18235 DISTANCE: 16.395 m HDG: -2.57 MOV: 1
+I: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 3240, local: 3239)
+I: HDG: -2.58 MOV: 1
+
+Terminating...
+Thanks for using picocom

@@ -1,0 +1,282 @@
+picocom v3.1
+
+port is        : /dev/ttyACM0
+flowcontrol    : none
+baudrate is    : 115200
+parity is      : none
+databits are   : 8
+stopbits are   : 1
+escape is      : C-a
+local echo is  : no
+noinit is      : no
+noreset is     : no
+hangup is      : no
+nolock is      : no
+send_cmd is    : sz -vv
+receive_cmd is : rz -vv -E
+imap is        : 
+omap is        : 
+emap is        : crcrlf,delbs,
+logfile is     : none
+initstring     : none
+exit_after is  : not set
+exit is        : no
+
+Type [C-a] [C-h] to see available commands
+Terminal ready
+I: Latest distance estimates on antenna path 0: ifft: 5.56, phase_slope: 10.33, rtt: 4.52 meters
+I: Latest distance estimates on antenna path 0: ifft: 5.86, phase_slope: 10.33, rtt: 4.52 meters
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: Latest distance estimates on antenna path 0: ifft: 5.86, phase_slope: 10.33, rtt: 4.59 meters
+I: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 2980, local: 2981)
+W: All subevents in ranging counter 2981 were aborted
+I: Latest distance estimates on antenna path 0: ifft: 5.86, phase_slope: 8.45, rtt: 4.52 meters
+I: Latest distance estimates on antenna path 0: ifft: 5.86, phase_slope: 8.32, rtt: 4.52 meters
+I: Latest distance estimates on antenna path 0: ifft: 5.56, phase_slope: 8.32, rtt: 4.52 meters
+I: Latest distance estimates on antenna path 0: ifft: 5.56, phase_slope: 8.32, rtt: 4.90 meters
+I: Latest distance estimates on antenna path 0: ifft: 5.56, phase_slope: 8.32, rtt: 5.03 meters
+I: Latest distance estimates on antenna path 0: ifft: 5.56, phase_slope: 8.45, rtt: 5.58 meters
+I: Latest distance estimates on antenna path 0: ifft: 5.56, phase_slope: 8.45, rtt: 5.75 meters
+I: Latest distance estimates on antenna path 0: ifft: 5.56, phase_slope: 8.57, rtt: 5.81 meters
+I: Latest distance estimates on antenna path 0: ifft: 5.56, phase_slope: 8.57, rtt: 5.58 meters
+I: Latest distance estimates on antenna path 0: ifft: 5.56, phase_slope: 8.76, rtt: 5.58 meters
+I: Latest distance estimates on antenna path 0: ifft: 5.27, phase_slope: 8.77, rtt: 5.58 meters
+I: Latest distance estimates on antenna path 0: ifft: 5.27, phase_slope: 8.76, rtt: 5.33 meters
+I: Latest distance estimates on antenna path 0: ifft: 5.27, phase_slope: 8.67, rtt: 5.33 meters
+I: Latest distance estimates on antenna path 0: ifft: 5.56, phase_slope: 8.76, rtt: 5.33 meters
+I: Latest distance estimates on antenna path 0: ifft: 5.56, phase_slope: 8.81, rtt: 5.24 meters
+I: Latest distance estimates on antenna path 0: ifft: 5.27, phase_slope: 8.73, rtt: 4.09 meters
+I: Latest distance estimates on antenna path 0: ifft: 5.27, phase_slope: 8.79, rtt: 4.09 meters
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: Latest distance estimates on antenna path 0: ifI: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 3000, local: 2999)
+ft: 5.27, phase_slope: 8.81, rtt: 4.50 meters
+I: Latest distance estimates on antenna path 0: ifft: 5.27, phase_slope: 8.81, rtt: 4.50 meters
+I: Latest distance estimates on antenna path 0: ifft: 5.27, phase_slope: 8.81, rtt: 4.67 meters
+I: Latest distance estimates on antenna path 0: ifft: 5.27, phase_slope: 8.89, rtt: 4.67 meters
+I: Latest distance estimates on antenna path 0: ifft: 5.27, phase_slope: 8.89, rtt: 4.67 meters
+I: Latest distance estimates on antenna path 0: ifft: 5.27, phase_slope: 8.89, rtt: 4.50 meters
+I: Latest distance estimates on antenna path 0: ifft: 5.27, phase_slope: 8.84, rtt: 4.67 meters
+I: Latest distance estimates on antenna path 0: ifft: 5.56, phase_slope: 8.84, rtt: 4.67 meters
+I: Latest distance estimates on antenna path 0: ifft: 5.56, phase_slope: 8.84, rtt: 4.50 meters
+I: Latest distance estimates on antenna path 0: ifft: 5.27, phase_slope: 8.80, rtt: 4.67 meters
+I: Latest distance estimates on antenna path 0: ifft: 5.27, phase_slope: 8.80, rtt: 4.67 meters
+I: Latest distance estimates on antenna path 0: ifft: 5.27, phase_slope: 8.80, rtt: 4.75 meters
+I: Latest distance estimates on antenna path 0: ifft: 5.27, phase_slope: 8.80, rtt: 4.75 meters
+I: Latest distance estimates on antenna path 0: ifft: 5.27, phase_slope: 8.80, rtt: 4.47 meters
+I: Latest distance estimates on antenna path 0: ifft: 5.27, phase_slope: 8.79, rtt: 5.10 meters
+I: Latest distance estimates on antenna path 0: ifft: 5.27, phase_slope: 8.79, rtt: 4.97 meters
+I: Latest distance estimates on antenna path 0: ifft: 5.27, phase_slope: 8.79, rtt: 5.10 meters
+I: Latest distance estimates on antenna path 0: ifft: 5.27, phase_slope: 8.75, rtt: 5.10 meters
+I: Latest distance estimates on antenna path 0: ifft: 5.27, phase_slope: 8.76, rtt: 5.10 meters
+I: Latest distance estimates on antenna path 0: ifft: 5.27, phase_slope: 8.76, rtt: 5.10 meters
+I: Latest distance estimates on antenna path 0: ifft: 5.27, phase_slope: 8.76, rtt: 4.97 meters
+I: Latest distance estimates on antenna path 0: ifft: 5.27, phase_slope: 8.76, rtt: 4.97 meters
+I: Latest distance estimates on antenna path 0: ifft: 5.27, phase_slope: 8.76, rtt: 4.97 meters
+I: Latest distance estimates on antenna path 0: ifft: 5.27, phase_slope: 8.76, rtt: 4.84 meters
+I: Latest distance estimates on antenna path 0: ifft: 5.27, phase_slope: 8.76, rtt: 4.24 meters
+I: Latest distance estimates on antenna path 0: ifft: 5.27, phase_slope: 8.78, rtt: 3.96 meters
+I: Latest distance estimates on antenna path 0: ifft: 5.27, phase_slope: 8.78, rtt: 3.96 meters
+I: Latest distance estimates on antenna path 0: ifft: 5.27, phase_slope: 8.78, rtt: 3.96 meters
+I: Latest distance estimates on antenna path 0: ifft: 5.27, phase_slope: 8.74, rtt: 3.96 meters
+I: Latest distance estimates on antenna path 0: ifft: 5.27, phase_slope: 8.74, rtt: 4.24 meters
+I: Latest distance estimates on antenna path 0: ifft: 5.27, phase_slope: 8.72, rtt: 3.66 meters
+I: Latest distance estimates on antenna path 0: ifft: 5.27, phase_slope: 8.74, rtt: 4.50 meters
+I: Latest distance estimates on antenna path 0: ifft: 5.27, phase_slope: 8.78, rtt: 4.50 meters
+I: Latest distance estimates on antenna path 0: ifft: 5.27, phase_slope: 8.78, rtt: 4.50 meters
+I: Latest distance estimates on antenna path 0: ifft: 5.27, phase_slope: 8.76, rtt: 4.50 meters
+I: Latest distance estimates on antenna path 0: ifft: 5.27, phase_slope: 8.76, rtt: 4.50 meters
+I: Latest distance estimates on antenna path 0: ifft: 5.27, phase_slope: 8.76, rtt: 3.57 meters
+I: Latest distance estimates on antenna path 0: ifft: 5.27, phase_slope: 8.76, rtt: 3.57 meters
+I: Latest distance estimates on antenna path 0: ifft: 5.27, phase_slope: 8.66, rtt: 3.57 meters
+I: Latest distance estimates on antenna path 0: ifft: 5.27, phase_slope: 8.66, rtt: 4.97 meters
+I: Latest distance estimates on antenna path 0: ifft: 5.27, phase_slope: 8.64, rtt: 3.57 meters
+I: Latest distance estimates on antenna path 0: ifft: 5.27, phase_slope: 8.64, rtt: 3.27 meters
+I: Latest distance estimates on antenna path 0: ifft: 5.27, phase_slope: 8.64, rtt: 3.57 meters
+I: Latest distance estimates on antenna path 0: ifft: 5.27, phase_slope: 8.64, rtt: 3.57 meters
+I: Latest distance estimates on antenna path 0: ifft: 5.27, phase_slope: 8.64, rtt: 3.57 meters
+I: Latest distance estimates on antenna path 0: ifft: 5.27, phase_slope: 8.66, rtt: 3.77 meters
+I: Latest distance estimates on antenna path 0: ifft: 5.27, phase_slope: 8.78, rtt: 3.77 meters
+I: Latest distance estimates on antenna path 0: ifft: 5.27, phase_slope: 8.80, rtt: 3.65 meters
+I: Latest distance estimates on antenna path 0: ifft: 5.27, phase_slope: 8.90, rtt: 3.11 meters
+I: Latest distance estimates on antenna path 0: ifft: 5.27, phase_slope: 8.95, rtt: 3.11 meters
+I: Latest distance estimates on antenna path 0: ifft: 5.27, phase_slope: 8.95, rtt: 3.65 meters
+I: Latest distance estimates on antenna path 0: ifft: 5.27, phase_slope: 8.99, rtt: 3.65 meters
+I: Latest distance estimates on antenna path 0: ifft: 5.56, phase_slope: 9.07, rtt: 4.32 meters
+I: Latest distance estimates on antenna path 0: ifft: 5.56, phase_slope: 8.99, rtt: 4.78 meters
+I: Latest distance estimates on antenna path 0: ifft: 5.56, phase_slope: 8.99, rtt: 4.32 meters
+I: Latest distance estimates on antenna path 0: ifft: 5.56, phase_slope: 8.99, rtt: 4.32 meters
+I: Latest distance estimates on antenna path 0: ifft: 5.56, phase_slope: 8.95, rtt: 4.68 meters
+I: Latest distance estimates on antenna path 0: ifft: 5.27, phase_slope: 8.91, rtt: 4.83 meters
+I: Latest distance estimates on antenna path 0: ifft: 5.27, phase_slope: 8.86, rtt: 4.83 meters
+I: Latest distance estimates on antenna path 0: ifft: 5.27, phase_slope: 8.86, rtt: 4.83 meters
+I: Latest distance estimates on antenna path 0: ifft: 5.27, phase_slope: 8.86, rtt: 4.68 meters
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: Latest distance estimates on antenna path 0: ifft: 5.27, phase_slope: 8.68, rtt: 4.68 meters
+I: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 3062, local: 3061)
+I: Latest distance estimates on antenna path 0: ifft: 5.27, phase_slope: 8.68, rtt: 4.16 meters
+I: Latest distance estimates on antenna path 0: ifft: 5.27, phase_slope: 8.68, rtt: 4.10 meters
+I: Latest distance estimates on antenna path 0: ifft: 5.27, phase_slope: 8.68, rtt: 4.06 meters
+I: Latest distance estimates on antenna path 0: ifft: 5.27, phase_slope: 8.68, rtt: 3.97 meters
+I: Latest distance estimates on antenna path 0: ifft: 5.27, phase_slope: 8.61, rtt: 3.97 meters
+I: Latest distance estimates on antenna path 0: ifft: 5.27, phase_slope: 8.81, rtt: 4.06 meters
+I: Latest distance estimates on antenna path 0: ifft: 5.27, phase_slope: 8.90, rtt: 4.06 meters
+I: Latest distance estimates on antenna path 0: ifft: 5.27, phase_slope: 8.81, rtt: 3.97 meters
+I: Latest distance estimates on antenna path 0: ifft: 5.27, phase_slope: 8.86, rtt: 3.97 meters
+I: Latest distance estimates on antenna path 0: ifft: 5.27, phase_slope: 8.81, rtt: 3.97 meters
+I: Latest distance estimates on antenna path 0: ifft: 5.27, phase_slope: 8.81, rtt: 3.97 meters
+I: Latest distance estimates on antenna path 0: ifft: 5.27, phase_slope: 8.78, rtt: 4.35 meters
+I: Latest distance estimates on antenna path 0: ifft: 5.27, phase_slope: 8.78, rtt: 4.67 meters
+I: Latest distance estimates on antenna path 0: ifft: 5.27, phase_slope: 8.86, rtt: 4.35 meters
+I: Latest distance estimates on antenna path 0: ifft: 5.27, phase_slope: 8.86, rtt: 4.34 meters
+I: Latest distance estimates on antenna path 0: ifft: 5.27, phase_slope: 8.86, rtt: 4.34 meters
+I: Latest distance estimates on antenna path 0: ifft: 5.27, phase_slope: 8.88, rtt: 4.34 meters
+I: Latest distance estimates on antenna path 0: ifft: 5.27, phase_slope: 8.88, rtt: 4.34 meters
+I: Latest distance estimates on antenna path 0: ifft: 5.27, phase_slope: 8.88, rtt: 4.34 meters
+I: Latest distance estimates on antenna path 0: ifft: 5.27, phase_slope: 8.85, rtt: 4.25 meters
+I: Latest distance estimates on antenna path 0: ifft: 5.27, phase_slope: 8.90, rtt: 4.25 meters
+I: Latest distance estimates on antenna path 0: ifft: 5.27, phase_slope: 8.90, rtt: 4.25 meters
+I: Latest distance estimates on antenna path 0: ifft: 5.27, phase_slope: 8.90, rtt: 4.34 meters
+I: Latest distance estimates on antenna path 0: ifft: 5.27, phase_slope: 8.85, rtt: 4.25 meters
+I: Latest distance estimates on antenna path 0: ifft: 5.27, phase_slope: 8.84, rtt: 4.25 meters
+I: Latest distance estimates on antenna path 0: ifft: 5.27, phase_slope: 8.72, rtt: 4.84 meters
+I: Latest distance estimates on antenna path 0: ifft: 5.27, phase_slope: 8.72, rtt: 4.84 meters
+I: Latest distance estimates on antenna path 0: ifft: 5.56, phase_slope: 8.72, rtt: 4.84 meters
+I: Latest distance estimates on antenna path 0: ifft: 5.27, phase_slope: 8.75, rtt: 4.84 meters
+I: Latest distance estimates on antenna path 0: ifft: 5.56, phase_slope: 8.75, rtt: 5.21 meters
+I: Latest distance estimates on antenna path 0: ifft: 5.56, phase_slope: 8.75, rtt: 5.21 meters
+I: Latest distance estimates on antenna path 0: ifft: 5.56, phase_slope: 8.75, rtt: 4.28 meters
+I: Latest distance estimates on antenna path 0: ifft: 5.56, phase_slope: 8.75, rtt: 4.89 meters
+I: Latest distance estimates on antenna path 0: ifft: 5.56, phase_slope: 8.75, rtt: 5.21 meters
+I: Latest distance estimates on antenna path 0: ifft: 5.56, phase_slope: 8.75, rtt: 4.89 meters
+I: Latest distance estimates on antenna path 0: ifft: 5.56, phase_slope: 8.75, rtt: 4.89 meters
+I: Latest distance estimates on antenna path 0: ifft: 5.56, phase_slope: 8.79, rtt: 4.84 meters
+I: Latest distance estimates on antenna path 0: ifft: 5.56, phase_slope: 8.79, rtt: 4.84 meters
+I: Latest distance estimates on antenna path 0: ifft: 5.27, phase_slope: 8.79, rtt: 4.55 meters
+I: Latest distance estimates on antenna path 0: ifft: 5.27, phase_slope: 8.81, rtt: 3.93 meters
+I: Latest distance estimates on antenna path 0: ifft: 5.56, phase_slope: 8.81, rtt: 3.93 meters
+I: Latest distance estimates on antenna path 0: ifft: 5.27, phase_slope: 8.81, rtt: 3.93 meters
+I: Latest distance estimates on antenna path 0: ifft: 5.27, phase_slope: 8.84, rtt: 3.18 meters
+I: Latest distance estimates on antenna path 0: ifft: 5.27, phase_slope: 8.84, rtt: 3.93 meters
+I: Latest distance estimates on antenna path 0: ifft: 5.27, phase_slope: 8.84, rtt: 3.93 meters
+I: Latest distance estimates on antenna path 0: ifft: 5.27, phase_slope: 8.83, rtt: 3.37 meters
+I: Latest distance estimates on antenna path 0: ifft: 5.27, phase_slope: 8.81, rtt: 3.37 meters
+I: Latest distance estimates on antenna path 0: ifft: 5.27, phase_slope: 8.81, rtt: 3.37 meters
+I: Latest distance estimates on antenna path 0: ifft: 5.27, phase_slope: 8.80, rtt: 3.19 meters
+I: Latest distance estimates on antenna path 0: ifft: 5.27, phase_slope: 8.77, rtt: 3.37 meters
+I: Latest distance estimates on antenna path 0: ifft: 5.27, phase_slope: 8.77, rtt: 3.37 meters
+I: Latest distance estimates on antenna path 0: ifft: 5.56, phase_slope: 8.77, rtt: 3.67 meters
+I: Latest distance estimates on antenna path 0: ifft: 5.56, phase_slope: 8.76, rtt: 3.37 meters
+I: Latest distance estimates on antenna path 0: ifft: 5.56, phase_slope: 8.76, rtt: 3.67 meters
+I: Latest distance estimates on antenna path 0: ifft: 5.56, phase_slope: 8.76, rtt: 4.28 meters
+I: Latest distance estimates on antenna path 0: ifft: 5.27, phase_slope: 8.77, rtt: 4.25 meters
+I: Latest distance estimates on antenna path 0: ifft: 5.56, phase_slope: 8.77, rtt: 4.28 meters
+I: Latest distance estimates on antenna path 0: ifft: 5.56, phase_slope: 8.79, rtt: 4.28 meters
+I: Latest distance estimates on antenna path 0: ifft: 5.27, phase_slope: 8.80, rtt: 4.28 meters
+I: Latest distance estimates on antenna path 0: ifft: 5.27, phase_slope: 8.80, rtt: 4.41 meters
+I: Latest distance estimates on antenna path 0: ifft: 5.27, phase_slope: 8.83, rtt: 4.41 meters
+I: Latest distance estimates on antenna path 0: ifft: 5.27, phase_slope: 8.86, rtt: 4.50 meters
+I: Latest distance estimates on antenna path 0: ifft: 5.27, phase_slope: 8.86, rtt: 4.65 meters
+I: Latest distance estimates on antenna path 0: ifft: 5.27, phase_slope: 8.88, rtt: 4.65 meters
+I: Latest distance estimates on antenna path 0: ifft: 5.27, phase_slope: 8.89, rtt: 4.65 meters
+I: Latest distance estimates on antenna path 0: ifft: 5.27, phase_slope: 8.89, rtt: 4.65 meters
+I: Latest distance estimates on antenna path 0: ifft: 5.27, phase_slope: 8.89, rtt: 4.81 meters
+I: Latest distance estimates on antenna path 0: ifft: 5.27, phase_slope: 8.89, rtt: 4.65 meters
+I: Latest distance estimates on antenna path 0: ifft: 5.27, phase_slope: 8.89, rtt: 4.39 meters
+I: Latest distance estimates on antenna path 0: ifft: 5.27, phase_slope: 8.89, rtt: 4.39 meters
+I: Latest distance estimates on antenna path 0: ifft: 5.27, phase_slope: 8.89, rtt: 3.64 meters
+I: Latest distance estimates on antenna path 0: ifft: 5.27, phase_slope: 8.89, rtt: 3.64 meters
+I: Latest distance estimates on antenna path 0: ifft: 5.27, phase_slope: 8.89, rtt: 3.64 meters
+I: Latest distance estimates on antenna path 0: ifft: 5.27, phase_slope: 8.89, rtt: 4.06 meters
+I: Latest distance estimates on antenna path 0: ifft: 5.27, phase_slope: 8.89, rtt: 3.64 meters
+I: Latest distance estimates on antenna path 0: ifft: 5.27, phase_slope: 8.84, rtt: 3.64 meters
+I: Latest distance estimates on antenna path 0: ifft: 5.27, phase_slope: 8.84, rtt: 3.64 meters
+I: Latest distance estimates on antenna path 0: ifft: 5.27, phase_slope: 8.82, rtt: 3.71 meters
+I: Latest distance estimates on antenna path 0: ifft: 5.27, phase_slope: 8.81, rtt: 4.06 meters
+I: Latest distance estimates on antenna path 0: ifft: 5.27, phase_slope: 8.78, rtt: 4.06 meters
+I: Latest distance estimates on antenna path 0: ifft: 5.27, phase_slope: 8.77, rtt: 3.71 meters
+I: Latest distance estimates on antenna path 0: ifft: 5.27, phase_slope: 8.69, rtt: 3.71 meters
+I: Latest distance estimates on antenna path 0: ifft: 5.27, phase_slope: 8.59, rtt: 3.06 meters
+I: Latest distance estimates on antenna path 0: ifft: 5.27, phase_slope: 8.44, rtt: 3.71 meters
+I: Latest distance estimates on antenna path 0: ifft: 5.27, phase_slope: 8.44, rtt: 3.15 meters
+I: Latest distance estimates on antenna path 0: ifft: 5.27, phase_slope: 8.44, rtt: 3.15 meters
+I: Latest distance estimates on antenna path 0: ifft: 5.27, phase_slope: 8.44, rtt: 3.15 meters
+I: Latest distance estimates on antenna path 0: ifft: 5.27, phase_slope: 8.62, rtt: 3.15 meters
+I: Latest distance estimates on antenna path 0: ifft: 5.27, phase_slope: 8.62, rtt: 3.19 meters
+I: Latest distance estimates on antenna path 0: ifft: 5.27, phase_slope: 8.64, rtt: 3.71 meters
+I: Latest distance estimates on antenna path 0: ifft: 5.27, phase_slope: 8.69, rtt: 3.71 meters
+I: Latest distance estimates on antenna path 0: ifft: 5.27, phase_slope: 8.86, rtt: 3.71 meters
+I: Latest distance estimates on antenna path 0: ifft: 5.27, phase_slope: 8.86, rtt: 3.27 meters
+I: Latest distance estimates on antenna path 0: ifft: 5.27, phase_slope: 8.86, rtt: 3.71 meters
+I: Latest distance estimates on antenna path 0: ifft: 5.27, phase_slope: 8.86, rtt: 3.58 meters
+I: Latest distance estimates on antenna path 0: ifft: 5.27, phase_slope: 8.86, rtt: 3.58 meters
+I: Latest distance estimates on antenna path 0: ifft: 5.27, phase_slope: 8.85, rtt: 3.58 meters
+I: Latest distance estimates on antenna path 0: ifft: 5.27, phase_slope: 8.80, rtt: 3.58 meters
+I: Latest distance estimates on antenna path 0: ifft: 5.56, phase_slope: 8.69, rtt: 3.58 meters
+I: Latest distance estimates on antenna path 0: ifft: 5.56, phase_slope: 8.67, rtt: 4.53 meters
+I: Latest distance estimates on antenna path 0: ifft: 5.56, phase_slope: 8.67, rtt: 4.53 meters
+I: Latest distance estimates on antenna path 0: ifft: 5.56, phase_slope: 8.66, rtt: 4.53 meters
+I: Latest distance estimates on antenna path 0: ifft: 5.27, phase_slope: 8.66, rtt: 4.53 meters
+I: Latest distance estimates on antenna path 0: ifft: 5.27, phase_slope: 8.66, rtt: 4.58 meters
+I: Latest distance estimates on antenna path 0: ifft: 5.27, phase_slope: 8.58, rtt: 4.58 meters
+I: Latest distance estimates on antenna path 0: ifft: 5.27, phase_slope: 8.58, rtt: 4.70 meters
+I: Latest distance estimates on antenna path 0: ifft: 5.27, phase_slope: 8.66, rtt: 4.58 meters
+I: Latest distance estimates on antenna path 0: ifft: 5.27, phase_slope: 8.67, rtt: 4.42 meters
+I: Latest distance estimates on antenna path 0: ifft: 5.27, phase_slope: 8.67, rtt: 4.42 meters
+I: Latest distance estimates on antenna path 0: ifft: 5.56, phase_slope: 8.67, rtt: 4.58 meters
+I: Latest distance estimates on antenna path 0: ifft: 5.56, phase_slope: 8.77, rtt: 4.61 meters
+I: Latest distance estimates on antenna path 0: ifft: 5.56, phase_slope: 8.81, rtt: 4.61 meters
+I: Latest distance estimates on antenna path 0: ifft: 5.56, phase_slope: 8.81, rtt: 4.61 meters
+I: Latest distance estimates on antenna path 0: ifft: 5.56, phase_slope: 8.81, rtt: 4.61 meters
+I: Latest distance estimates on antenna path 0: ifft: 5.27, phase_slope: 8.97, rtt: 4.61 meters
+I: Latest distance estimates on antenna path 0: ifft: 5.56, phase_slope: 8.97, rtt: 4.61 meters
+I: Latest distance estimates on antenna path 0: ifft: 5.27, phase_slope: 9.04, rtt: 4.61 meters
+I: Latest distance estimates on antenna path 0: ifft: 5.27, phase_slope: 9.07, rtt: 4.46 meters
+I: Latest distance estimates on antenna path 0: ifft: 5.27, phase_slope: 9.07, rtt: 3.59 meters
+I: Latest distance estimates on antenna path 0: ifft: 5.27, phase_slope: 9.04, rtt: 3.49 meters
+I: Latest distance estimates on antenna path 0: ifft: 5.27, phase_slope: 9.04, rtt: 3.49 meters
+I: Latest distance estimates on antenna path 0: ifft: 5.27, phase_slope: 9.05, rtt: 3.27 meters
+I: Latest distance estimates on antenna path 0: ifft: 5.27, phase_slope: 9.09, rtt: 3.27 meters
+I: Latest distance estimates on antenna path 0: ifft: 5.27, phase_slope: 9.09, rtt: 3.26 meters
+I: Latest distance estimates on antenna path 0: ifft: 5.27, phase_slope: 9.09, rtt: 3.26 meters
+I: Latest distance estimates on antenna path 0: ifft: 5.27, phase_slope: 9.09, rtt: 3.26 meters
+I: Latest distance estimates on antenna path 0: ifft: 5.27, phase_slope: 9.09, rtt: 3.27 meters
+I: Latest distance estimates on antenna path 0: ifft: 5.27, phase_slope: 9.09, rtt: 3.26 meters
+I: Latest distance estimates on antenna path 0: ifft: 5.27, phase_slope: 9.09, rtt: 3.99 meters
+I: Latest distance estimates on antenna path 0: ifft: 5.56, phase_slope: 9.09, rtt: 3.99 meters
+I: Latest distance estimates on antenna path 0: ifft: 5.86, phase_slope: 9.23, rtt: 3.99 meters
+I: Latest distance estimates on antenna path 0: ifft: 5.86, phase_slope: 9.04, rtt: 4.17 meters
+I: Latest distance estimates on antenna path 0: ifft: 5.86, phase_slope: 8.91, rtt: 4.17 meters
+I: Latest distance estimates on antenna path 0: ifft: 5.86, phase_slope: 8.91, rtt: 4.17 meters
+I: Latest distance estimates on antenna path 0: ifft: 5.86, phase_slope: 8.91, rtt: 3.86 meters
+I: Latest distance estimates on antenna path 0: ifft: 5.86, phase_slope: 8.91, rtt: 3.34 meters
+I: Latest distance estimates on antenna path 0: ifft: 5.86, phase_slope: 8.86, rtt: 3.86 meters
+I: Latest distance estimates on antenna path 0: ifft: 5.56, phase_slope: 8.65, rtt: 3.86 meters
+I: Latest distance estimates on antenna path 0: ifft: 5.56, phase_slope: 8.57, rtt: 3.86 meters
+I: Latest distance estimates on antenna path 0: ifft: 5.56, phase_slope: 8.57, rtt: 3.34 meters
+I: Latest distance estimates on antenna path 0: ifft: 5.56, phase_slope: 8.69, rtt: 3.14 meters
+I: Latest distance estimates on antenna path 0: ifft: 5.56, phase_slope: 8.69, rtt: 3.14 meters
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: Latest distance estimates on anI: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 3206, local: 3205)
+tenna path 0: ifft: 5.56, phase_slope: 8.69, rtt: 3.14 meters
+I: Latest distance estimates on antenna path 0: ifft: 5.56, phase_slope: 8.69, rtt: 3.14 meters
+I: Latest distance estimates on antenna path 0: ifft: 5.56, phase_slope: 8.69, rtt: 3.87 meters
+I: Latest distance estimates on antenna path 0: ifft: 5.56, phase_slope: 9.47, rtt: 3.87 meters
+I: Latest distance estimates on antenna path 0: ifft: 5.61, phase_slope: 9.47, rtt: 3.14 meters
+I: Latest distance estimates on antenna path 0: ifft: 5.61, phase_slope: 9.47, rtt: 2.97 meters
+I: Latest distance estimates on antenna path 0: ifft: 5.56, phase_slope: 9.34, rtt: 2.97 meters
+I: Latest distance estimates on antenna path 0: ifft: 5.56, phase_slope: 9.34, rtt: 3.98 meters
+I: Latest distance estimates on antenna path 0: ifft: 5.61, phase_slope: 9.34, rtt: 3.98 meters
+I: Latest distance estimates on antenna path 0: ifft: 5.62, phase_slope: 8.27, rtt: 5.09 meters
+I: Latest distance estimates on antenna path 0: ifft: 5.62, phase_slope: 8.00, rtt: 5.05 meters
+I: Latest distance estimates on antenna path 0: ifft: 5.62, phase_slope: 7.95, rtt: 5.05 meters
+I: Latest distance estimates on antenna path 0: ifft: 6.15, phase_slope: 7.89, rtt: 3.98 meters
+I: Latest distance estimates on antenna path 0: ifft: 6.15, phase_slope: 7.82, rtt: 3.98 meters
+I: Latest distance estimates on antenna path 0: ifft: 6.15, phase_slope: 7.80, rtt: 3.98 meters
+I: Latest distance estimates on antenna path 0: ifft: 6.15, phase_slope: 7.80, rtt: 3.68 meters
+I: Latest distance estimates on antenna path 0: ifft: 6.15, phase_slope: 7.82, rtt: 3.63 meters
+I: Latest distance estimates on antenna path 0: ifft: 6.15, phase_slope: 7.82, rtt: 3.68 meters
+I: Latest distance estimates on antenna path 0: ifft: 6.15, phase_slope: 7.82, rtt: 3.28 meters
+I: Latest distance estimates on antenna path 0: ifft: 6.15, phase_slope: 7.82, rtt: 3.28 meters
+
+Terminating...
+Thanks for using picocom

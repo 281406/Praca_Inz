@@ -1,0 +1,1030 @@
+picocom v3.1
+
+port is        : /dev/ttyACM0
+flowcontrol    : none
+baudrate is    : 115200
+parity is      : none
+databits are   : 8
+stopbits are   : 1
+escape is      : C-a
+local echo is  : no
+noinit is      : no
+noreset is     : no
+hangup is      : no
+nolock is      : no
+send_cmd is    : sz -vv
+receive_cmd is : rz -vv -E
+imap is        : 
+omap is        : 
+emap is        : crcrlf,delbs,
+logfile is     : none
+initstring     : none
+exit_after is  : not set
+exit is        : no
+
+Type [C-a] [C-h] to see available commands
+Terminal ready
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: HDG: -0.63 MOV: 1
+I: HDG: -0.63 MOV: 1
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: 15857 DISTANCE: 14.346 m HDG: -0.64 MOV: 0
+I: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 173, local: 172)
+I: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 174, local: 172)
+I: HDG: -0.64 MOV: 1
+I: 15858 DISTANCE: 14.346 m HDG: -0.64 MOV: 1
+I: HDG: -0.64 MOV: 1
+I: 15859 DISTANCE: 14.849 m HDG: -0.64 MOV: 1
+I: HDG: -0.64 MOV: 0
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: HDG: -0.64 MOV: 0
+I: 15860 DISTANCE: 14.931 m HDG: -0.64 MOV: 0
+I: HDG: -0.64 MOV: 0
+I: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 179, local: 180)
+I: HDG: -0.64 MOV: 0
+I: HDG: -0.64 MOV: 0
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 180, local: 181)
+W: All subevents in ranging counter 181 were aborted
+I: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 182, local: 181)
+I: HDG: -0.64 MOV: 0
+I: HDG: -0.64 MOV: 0
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: 15861 DISTANCE: 14.931 m HDG: -0.64 MOV: 0
+I: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 184, local: 183)
+I: HDG: -0.64 MOV: 0
+I: 15862 DISTANCE: 14.681 m HDG: -0.64 MOV: 0
+I: HDG: -0.64 MOV: 0
+I: HDG: -0.64 MOV: 0
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: 15863 DISTANCE: 14.665 m HDG: -0.64 MOV: 0
+I: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 187, local: 186)
+I: HDG: -0.64 MOV: 0
+I: HDG: -0.64 MOV: 0
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: 15864 DISTANCE: 14.673 m HDG: -0.64 MOV: 0
+I: HDG: -0.64 MOV: 0
+I: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 189, local: 190)
+I: HDG: -0.64 MOV: 0
+I: HDG: -0.64 MOV: 0
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: HDG: -0.64 MOV: 0
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 190, local: 191)
+I: HDG: -0.64 MOV: 0
+I: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 191, local: 194)
+I: HDG: -0.64 MOV: 0
+I: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 193, local: 195)
+I: HDG: -0.64 MOV: 0
+I: HDG: -0.64 MOV: 0
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 194, local: 196)
+I: HDG: -0.64 MOV: 0
+I: HDG: -0.64 MOV: 0
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 195, local: 198)
+I: HDG: -0.64 MOV: 0
+I: HDG: -0.64 MOV: 0
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 196, local: 200)
+W: All subevents in ranging counter 200 were aborted
+I: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 201, local: 200)
+I: HDG: -0.64 MOV: 0
+I: 15865 DISTANCE: 14.644 m HDG: -0.64 MOV: 0
+I: HDG: -0.64 MOV: 0
+I: 15866 DISTANCE: 14.613 m HDG: -0.64 MOV: 0
+I: HDG: -0.64 MOV: 0
+I: 15867 DISTANCE: 14.620 m HDG: -0.64 MOV: 0
+I: HDG: -0.64 MOV: 0
+I: HDG: -0.64 MOV: 0
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: 15868 DISTANCE: 14.620 m HDG: -0.64 MOV: 0
+I: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 206, local: 205)
+I: HDG: -0.64 MOV: 0
+I: HDG: -0.64 MOV: 0
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: 15869 DISTANCE: 14.620 m HDG: -0.64 MOV: 0
+I: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 208, local: 207)
+I: HDG: -0.64 MOV: 0
+I: 15870 DISTANCE: 14.660 m HDG: -0.64 MOV: 0
+I: HDG: -0.64 MOV: 0
+I: HDG: -0.64 MOV: 0
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: 15871 DISTANCE: 14.666 m HDG: -0.64 MOV: 0
+I: HDG: -0.64 MOV: 0
+I: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 211, local: 212)
+I: HDG: -0.64 MOV: 0
+I: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 212, local: 213)
+I: HDG: -0.64 MOV: 0
+I: HDG: -0.64 MOV: 0
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: HDG: -0.64 MOV: 0
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 213, local: 214)
+I: HDG: -0.64 MOV: 0
+I: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 214, local: 217)
+I: HDG: -0.64 MOV: 0
+I: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 215, local: 218)
+I: HDG: -0.64 MOV: 0
+I: HDG: -0.64 MOV: 0
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 217, local: 219)
+I: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 218, local: 219)
+I: HDG: -0.64 MOV: 0
+I: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 219, local: 221)
+I: HDG: -0.64 MOV: 0
+I: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 221, local: 222)
+I: HDG: -0.64 MOV: 0
+I: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 222, local: 223)
+I: HDG: -0.64 MOV: 0
+I: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 223, local: 224)
+I: HDG: -0.64 MOV: 0
+I: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 224, local: 225)
+I: HDG: -0.64 MOV: 0
+I: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 225, local: 226)
+I: HDG: -0.64 MOV: 0
+I: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 226, local: 227)
+I: HDG: -0.64 MOV: 0
+I: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 227, local: 228)
+I: HDG: -0.64 MOV: 0
+I: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 228, local: 229)
+I: HDG: -0.64 MOV: 0
+I: HDG: -0.64 MOV: 0
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: HDG: -0.64 MOV: 0
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 229, local: 230)
+I: HDG: -0.64 MOV: 0
+I: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 230, local: 233)
+I: HDG: -0.64 MOV: 0
+I: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 231, local: 234)
+I: HDG: -0.64 MOV: 0
+I: HDG: -0.64 MOV: 0
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: HDG: -0.64 MOV: 0
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: HDG: -0.64 MOV: 0
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 233, local: 235)
+I: HDG: -0.64 MOV: 0
+I: HDG: -0.64 MOV: 0
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 234, local: 239)
+I: HDG: -0.64 MOV: 0
+I: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 235, local: 241)
+I: HDG: -0.64 MOV: 0
+I: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 240, local: 242)
+I: HDG: -0.64 MOV: 0
+I: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 242, local: 243)
+W: Local step data appears malformed.
+I: 15872 DISTANCE: 14.688 m HDG: -0.64 MOV: 0
+I: HDG: -0.64 MOV: 0
+I: HDG: -0.64 MOV: 0
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: HDG: -0.64 MOV: 0
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: 15873 DISTANCE: 14.666 m HDG: -0.64 MOV: 0
+I: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 245, local: 244)
+I: HDG: -0.64 MOV: 0
+I: HDG: -0.64 MOV: 0
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: 15874 DISTANCE: 14.708 m HDG: -0.64 MOV: 0
+I: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 248, local: 247)
+I: HDG: -0.64 MOV: 0
+I: HDG: -0.64 MOV: 0
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: 15875 DISTANCE: 14.666 m HDG: -0.64 MOV: 0
+I: HDG: -0.64 MOV: 0
+I: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 250, local: 251)
+W: Local step data appears malformed.
+I: 15876 DISTANCE: 14.684 m HDG: -0.64 MOV: 0
+I: HDG: -0.64 MOV: 0
+I: HDG: -0.64 MOV: 0
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: 15877 DISTANCE: 14.482 m HDG: -0.64 MOV: 0
+I: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 253, local: 252)
+I: HDG: -0.64 MOV: 0
+I: HDG: -0.64 MOV: 0
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: HDG: -0.64 MOV: 0
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: 15878 DISTANCE: 14.471 m HDG: -0.64 MOV: 0
+I: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 255, local: 254)
+I: HDG: -0.64 MOV: 0
+I: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 256, local: 257)
+I: HDG: -0.64 MOV: 0
+I: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 257, local: 258)
+W: Local step data appears malformed.
+I: 15879 DISTANCE: 14.471 m HDG: -0.64 MOV: 0
+I: HDG: -0.64 MOV: 0
+I: HDG: -0.64 MOV: 0
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: 15880 DISTANCE: 14.627 m HDG: -0.64 MOV: 0
+I: HDG: -0.64 MOV: 0
+I: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 260, local: 261)
+W: Local step data appears malformed.
+I: 15881 DISTANCE: 14.658 m HDG: -0.64 MOV: 0
+I: HDG: -0.64 MOV: 0
+I: 15882 DISTANCE: 14.675 m HDG: -0.64 MOV: 0
+I: HDG: -0.64 MOV: 0
+I: HDG: -0.64 MOV: 0
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: 15883 DISTANCE: 14.726 m HDG: -0.64 MOV: 0
+I: HDG: -0.64 MOV: 0
+I: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 264, local: 265)
+I: HDG: -0.64 MOV: 0
+I: HDG: -0.64 MOV: 0
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: HDG: -0.64 MOV: 0
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 265, local: 266)
+I: HDG: -0.64 MOV: 0
+I: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 266, local: 269)
+I: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 268, local: 269)
+I: HDG: -0.64 MOV: 0
+I: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 269, local: 270)
+I: HDG: -0.64 MOV: 0
+I: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 270, local: 271)
+I: HDG: -0.64 MOV: 0
+I: HDG: -0.64 MOV: 0
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 271, local: 272)
+W: All subevents in ranging counter 272 were aborted
+I: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 273, local: 272)
+I: HDG: -0.64 MOV: 0
+I: 15884 DISTANCE: 14.691 m HDG: -0.64 MOV: 0
+I: HDG: -0.64 MOV: 0
+I: HDG: -0.64 MOV: 0
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: HDG: -0.64 MOV: 0
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: HDG: -0.64 MOV: 0
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: 15885 DISTANCE: 14.561 m HDG: -0.64 MOV: 0
+I: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 276, local: 275)
+I: HDG: -0.64 MOV: 0
+I: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 278, local: 279)
+I: HDG: -0.64 MOV: 0
+I: HDG: -0.64 MOV: 0
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 279, local: 280)
+W: All subevents in ranging counter 280 were aborted
+I: HDG: -0.64 MOV: 0
+I: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 281, local: 282)
+I: HDG: -0.64 MOV: 0
+I: HDG: -0.64 MOV: 0
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 282, local: 283)
+I: HDG: -0.64 MOV: 0
+I: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 283, local: 285)
+I: HDG: -0.64 MOV: 0
+I: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 284, local: 286)
+I: HDG: -0.64 MOV: 0
+I: HDG: -0.64 MOV: 0
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 286, local: 287)
+I: HDG: -0.64 MOV: 0
+I: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 287, local: 289)
+I: HDG: -0.64 MOV: 0
+I: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 288, local: 290)
+I: HDG: -0.64 MOV: 0
+I: HDG: -0.64 MOV: 0
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 289, local: 291)
+I: HDG: -0.64 MOV: 0
+I: HDG: -0.64 MOV: 0
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 290, local: 293)
+I: HDG: -0.64 MOV: 0
+I: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 291, local: 295)
+I: HDG: -0.64 MOV: 0
+I: HDG: -0.64 MOV: 0
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 293, local: 296)
+I: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 295, local: 296)
+I: HDG: -0.64 MOV: 0
+I: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 297, local: 298)
+I: HDG: -0.64 MOV: 0
+I: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 298, local: 299)
+I: HDG: -0.64 MOV: 0
+I: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 299, local: 300)
+I: HDG: -0.64 MOV: 0
+I: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 300, local: 301)
+I: HDG: -0.64 MOV: 0
+I: HDG: -0.64 MOV: 0
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 301, local: 302)
+I: HDG: -0.64 MOV: 0
+I: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 302, local: 304)
+I: HDG: -0.64 MOV: 0
+I: HDG: -0.64 MOV: 0
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 304, local: 305)
+I: HDG: -0.64 MOV: 0
+I: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 305, local: 307)
+I: HDG: -0.64 MOV: 0
+I: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 307, local: 308)
+I: HDG: -0.64 MOV: 0
+I: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 308, local: 309)
+W: Local step data appears malformed.
+I: 15886 DISTANCE: 12.041 m HDG: -0.64 MOV: 0
+I: HDG: -0.64 MOV: 0
+I: HDG: -0.64 MOV: 0
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: HDG: -0.64 MOV: 0
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: HDG: -0.64 MOV: 0
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: 15887 DISTANCE: 14.609 m HDG: -0.64 MOV: 0
+I: HDG: -0.64 MOV: 0
+I: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 311, local: 314)
+I: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 312, local: 314)
+I: HDG: -0.64 MOV: 0
+I: HDG: -0.64 MOV: 0
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 314, local: 315)
+W: All subevents in ranging counter 315 were aborted
+I: HDG: -0.64 MOV: 0
+I: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 316, local: 317)
+I: HDG: -0.64 MOV: 0
+I: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 317, local: 318)
+I: HDG: -0.64 MOV: 0
+I: HDG: -0.64 MOV: 0
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: HDG: -0.64 MOV: 0
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 318, local: 319)
+I: HDG: -0.64 MOV: 0
+I: HDG: -0.64 MOV: 0
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 319, local: 322)
+I: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 320, local: 322)
+I: HDG: -0.64 MOV: 0
+I: HDG: -0.64 MOV: 0
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: HDG: -0.64 MOV: 0
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 323, local: 324)
+I: HDG: -0.64 MOV: 0
+I: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 324, local: 327)
+I: HDG: -0.64 MOV: 0
+I: HDG: -0.64 MOV: 0
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 325, local: 328)
+I: HDG: -0.64 MOV: 0
+I: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 327, local: 330)
+I: HDG: -0.64 MOV: 0
+I: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 330, local: 331)
+W: Local step data appears malformed.
+I: 15888 DISTANCE: 14.657 m HDG: -0.64 MOV: 0
+I: HDG: -0.64 MOV: 0
+I: HDG: -0.64 MOV: 0
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: HDG: -0.64 MOV: 0
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: 15889 DISTANCE: 14.537 m HDG: -0.64 MOV: 0
+I: HDG: -0.64 MOV: 0
+I: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 333, local: 335)
+I: HDG: -0.64 MOV: 0
+I: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 334, local: 336)
+W: Local step data appears malformed.
+I: 15890 DISTANCE: 14.417 m HDG: -0.64 MOV: 0
+I: HDG: -0.64 MOV: 0
+I: HDG: -0.64 MOV: 0
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: 15891 DISTANCE: 14.555 m HDG: -0.64 MOV: 0
+I: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 338, local: 337)
+I: HDG: -0.64 MOV: 0
+I: HDG: -0.64 MOV: 0
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: 15892 DISTANCE: 14.694 m HDG: -0.64 MOV: 0
+I: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 340, local: 339)
+I: HDG: -0.64 MOV: 0
+I: 15893 DISTANCE: 14.693 m HDG: -0.64 MOV: 0
+I: HDG: -0.64 MOV: 0
+I: 15894 DISTANCE: 14.581 m HDG: -0.64 MOV: 0
+I: HDG: -0.64 MOV: 0
+I: 15895 DISTANCE: 14.581 m HDG: -0.64 MOV: 0
+I: HDG: -0.64 MOV: 0
+I: HDG: -0.64 MOV: 0
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: HDG: -0.64 MOV: 0
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: 15896 DISTANCE: 14.673 m HDG: -0.64 MOV: 0
+I: HDG: -0.64 MOV: 0
+I: HDG: -0.64 MOV: 0
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 345, local: 347)
+I: HDG: -0.64 MOV: 0
+I: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 346, local: 349)
+I: HDG: -0.64 MOV: 0
+I: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 348, local: 350)
+I: HDG: -0.64 MOV: 0
+I: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 350, local: 351)
+W: Local step data appears malformed.
+I: 15897 DISTANCE: 14.682 m HDG: -0.64 MOV: 0
+I: HDG: -0.64 MOV: 0
+I: HDG: -0.64 MOV: 0
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: HDG: -0.64 MOV: 0
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: 15898 DISTANCE: 14.647 m HDG: -0.64 MOV: 0
+I: HDG: -0.64 MOV: 0
+I: HDG: -0.64 MOV: 0
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 353, local: 355)
+I: HDG: -0.64 MOV: 0
+I: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 354, local: 357)
+I: HDG: -0.64 MOV: 0
+I: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 356, local: 358)
+W: Local step data appears malformed.
+I: 15899 DISTANCE: 14.604 m HDG: -0.64 MOV: 0
+I: HDG: -0.64 MOV: 0
+I: HDG: -0.64 MOV: 0
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: HDG: -0.64 MOV: 0
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: HDG: -0.64 MOV: 0
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: 15900 DISTANCE: 14.606 m HDG: -0.64 MOV: 0
+I: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 360, local: 359)
+I: HDG: -0.64 MOV: 0
+I: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 361, local: 363)
+I: HDG: -0.64 MOV: 0
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: HDG: -0.64 MOV: 0
+I: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 363, local: 364)
+I: HDG: -0.64 MOV: 0
+I: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 364, local: 366)
+I: HDG: -0.64 MOV: 0
+I: HDG: -0.64 MOV: 0
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: HDG: -0.64 MOV: 0
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 365, local: 367)
+I: HDG: -0.64 MOV: 0
+I: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 366, local: 370)
+I: HDG: -0.64 MOV: 0
+I: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 368, local: 371)
+I: HDG: -0.64 MOV: 0
+I: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 370, local: 372)
+I: HDG: -0.64 MOV: 0
+I: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 371, local: 373)
+I: HDG: -0.64 MOV: 0
+I: HDG: -0.64 MOV: 0
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 372, local: 374)
+I: HDG: -0.64 MOV: 0
+I: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 374, local: 376)
+I: HDG: -0.64 MOV: 0
+I: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 375, local: 377)
+I: HDG: -0.64 MOV: 0
+I: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 377, local: 378)
+I: HDG: -0.64 MOV: 0
+I: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 378, local: 379)
+I: HDG: -0.64 MOV: 0
+I: HDG: -0.64 MOV: 0
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 379, local: 380)
+I: HDG: -0.64 MOV: 0
+I: HDG: -0.64 MOV: 0
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: HDG: -0.64 MOV: 0
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 380, local: 382)
+I: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 381, local: 382)
+I: HDG: -0.64 MOV: 0
+I: HDG: -0.64 MOV: 0
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 384, local: 385)
+I: HDG: -0.64 MOV: 0
+I: HDG: -0.64 MOV: 0
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 385, local: 387)
+I: HDG: -0.64 MOV: 0
+I: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 386, local: 389)
+I: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 387, local: 389)
+I: HDG: -0.64 MOV: 0
+I: 15901 DISTANCE: 14.633 m HDG: -0.64 MOV: 0
+I: HDG: -0.64 MOV: 0
+I: HDG: -0.64 MOV: 0
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: HDG: -0.64 MOV: 0
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: 15902 DISTANCE: 14.657 m HDG: -0.64 MOV: 0
+I: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 392, local: 391)
+I: HDG: -0.64 MOV: 0
+I: 15903 DISTANCE: 14.718 m HDG: -0.64 MOV: 0
+I: HDG: -0.64 MOV: 0
+I: HDG: -0.64 MOV: 0
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: 15904 DISTANCE: 14.718 m HDG: -0.64 MOV: 0
+I: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 396, local: 395)
+I: HDG: -0.64 MOV: 0
+I: HDG: -0.64 MOV: 0
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: HDG: -0.64 MOV: 0
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: 15905 DISTANCE: 14.691 m HDG: -0.64 MOV: 0
+I: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 398, local: 397)
+I: HDG: -0.64 MOV: 0
+I: HDG: -0.64 MOV: 0
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 399, local: 400)
+I: HDG: -0.64 MOV: 0
+I: HDG: -0.64 MOV: 0
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 400, local: 402)
+I: HDG: -0.64 MOV: 0
+I: HDG: -0.64 MOV: 0
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 401, local: 404)
+I: HDG: -0.64 MOV: 0
+I: HDG: -0.64 MOV: 0
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: HDG: -0.64 MOV: 0
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 402, local: 406)
+I: HDG: -0.64 MOV: 0
+I: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 404, local: 409)
+I: HDG: -0.64 MOV: 0
+I: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 407, local: 410)
+I: HDG: -0.64 MOV: 0
+I: HDG: -0.64 MOV: 0
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: HDG: -0.64 MOV: 0
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 410, local: 411)
+W: All subevents in ranging counter 411 were aborted
+I: HDG: -0.64 MOV: 0
+I: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 412, local: 414)
+W: Local step data appears malformed.
+I: 15906 DISTANCE: 14.655 m HDG: -0.64 MOV: 0
+I: HDG: -0.64 MOV: 0
+I: HDG: -0.64 MOV: 0
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: 15907 DISTANCE: 14.703 m HDG: -0.64 MOV: 0
+I: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 416, local: 415)
+I: HDG: -0.64 MOV: 0
+I: 15908 DISTANCE: 14.727 m HDG: -0.64 MOV: 0
+I: HDG: -0.64 MOV: 0
+I: HDG: -0.64 MOV: 0
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: HDG: -0.64 MOV: 0
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: HDG: -0.64 MOV: 0
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: 15909 DISTANCE: 14.669 m HDG: -0.64 MOV: 0
+I: HDG: -0.64 MOV: 0
+I: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 419, local: 422)
+I: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 420, local: 422)
+I: HDG: -0.64 MOV: 0
+I: HDG: -0.64 MOV: 0
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 422, local: 423)
+I: HDG: -0.64 MOV: 0
+I: HDG: -0.64 MOV: 0
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 423, local: 425)
+I: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 424, local: 425)
+I: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 426, local: 425)
+I: HDG: -0.64 MOV: 0
+I: 15910 DISTANCE: 14.669 m HDG: -0.64 MOV: 0
+I: HDG: -0.64 MOV: 0
+I: 15911 DISTANCE: 14.669 m HDG: -0.64 MOV: 0
+I: HDG: -0.64 MOV: 0
+I: 15912 DISTANCE: 14.656 m HDG: -0.64 MOV: 0
+I: HDG: -0.64 MOV: 0
+I: HDG: -0.64 MOV: 0
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: 15913 DISTANCE: 14.656 m HDG: -0.64 MOV: 0
+I: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 431, local: 430)
+I: HDG: -0.64 MOV: 0
+I: HDG: -0.64 MOV: 0
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: HDG: -0.64 MOV: 0
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: HDG: -0.64 MOV: 0
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: 15914 DISTANCE: 14.656 m HDG: -0.64 MOV: 0
+I: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 433, local: 432)
+I: HDG: -0.64 MOV: 0
+I: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 434, local: 436)
+I: HDG: -0.64 MOV: 0
+I: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 436, local: 437)
+I: HDG: -0.64 MOV: 0
+I: HDG: -0.64 MOV: 0
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 437, local: 438)
+I: HDG: -0.64 MOV: 0
+I: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 438, local: 440)
+I: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 439, local: 440)
+I: HDG: -0.64 MOV: 0
+I: 15915 DISTANCE: 14.668 m HDG: -0.64 MOV: 0
+I: HDG: -0.64 MOV: 0
+I: 15916 DISTANCE: 14.587 m HDG: -0.64 MOV: 0
+I: HDG: -0.64 MOV: 0
+I: HDG: -0.64 MOV: 0
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: HDG: -0.64 MOV: 0
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: 15917 DISTANCE: 14.638 m HDG: -0.64 MOV: 0
+I: HDG: -0.64 MOV: 0
+I: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 444, local: 446)
+I: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 445, local: 446)
+I: HDG: -0.64 MOV: 0
+I: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 446, local: 447)
+W: Local step data appears malformed.
+I: 15918 DISTANCE: 14.199 m HDG: -0.64 MOV: 0
+I: HDG: -0.64 MOV: 0
+I: HDG: -0.64 MOV: 0
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: HDG: -0.64 MOV: 0
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: HDG: -0.64 MOV: 0
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: 15919 DISTANCE: 14.608 m HDG: -0.64 MOV: 0
+I: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 449, local: 448)
+I: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 451, local: 448)
+I: HDG: -0.64 MOV: 0
+I: HDG: -0.64 MOV: 0
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: 15920 DISTANCE: 14.575 m HDG: -0.64 MOV: 0
+I: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 453, local: 452)
+I: HDG: -0.64 MOV: 0
+I: 15921 DISTANCE: 14.571 m HDG: -0.64 MOV: 0
+I: HDG: -0.64 MOV: 0
+I: HDG: -0.64 MOV: 0
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: 15922 DISTANCE: 14.554 m HDG: -0.64 MOV: 0
+I: HDG: -0.64 MOV: 0
+I: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 456, local: 457)
+I: HDG: -0.64 MOV: 0
+I: HDG: -0.64 MOV: 0
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 457, local: 458)
+I: HDG: -0.64 MOV: 0
+I: HDG: -0.64 MOV: 0
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 458, local: 460)
+I: HDG: -0.64 MOV: 0
+I: HDG: -0.64 MOV: 0
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: HDG: -0.64 MOV: 0
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 460, local: 462)
+I: HDG: -0.64 MOV: 0
+I: HDG: -0.64 MOV: 0
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: HDG: -0.64 MOV: 0
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 461, local: 465)
+I: HDG: -0.64 MOV: 0
+I: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 464, local: 468)
+I: HDG: -0.64 MOV: 0
+I: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 466, local: 469)
+I: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 468, local: 469)
+I: HDG: -0.64 MOV: 0
+I: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 469, local: 470)
+I: HDG: -0.64 MOV: 0
+I: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 470, local: 471)
+W: All subevents in ranging counter 471 were aborted
+I: HDG: -0.64 MOV: 0
+I: HDG: -0.64 MOV: 0
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: 15923 DISTANCE: 14.554 m HDG: -0.64 MOV: 0
+I: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 473, local: 472)
+I: HDG: -0.64 MOV: 0
+I: 15924 DISTANCE: 14.633 m HDG: -0.64 MOV: 0
+I: HDG: -0.64 MOV: 0
+I: 15925 DISTANCE: 14.669 m HDG: -0.64 MOV: 0
+I: HDG: -0.64 MOV: 0
+I: HDG: -0.64 MOV: 0
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: HDG: -0.64 MOV: 0
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: 15926 DISTANCE: 14.651 m HDG: -0.64 MOV: 0
+I: HDG: -0.64 MOV: 0
+I: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 477, local: 479)
+W: All subevents in ranging counter 479 were aborted
+I: HDG: -0.64 MOV: 0
+I: HDG: -0.64 MOV: 0
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: 15927 DISTANCE: 14.672 m HDG: -0.64 MOV: 0
+I: HDG: -0.64 MOV: 0
+I: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 481, local: 482)
+I: HDG: -0.64 MOV: 0
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: HDG: -0.64 MOV: 0
+I: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 482, local: 483)
+W: All subevents in ranging counter 483 were aborted
+I: HDG: -0.64 MOV: 0
+I: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 484, local: 485)
+I: HDG: -0.64 MOV: 0
+I: HDG: -0.64 MOV: 0
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: HDG: -0.64 MOV: 0
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 485, local: 486)
+I: HDG: -0.64 MOV: 0
+I: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 486, local: 489)
+I: HDG: -0.64 MOV: 0
+I: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 487, local: 490)
+I: HDG: -0.64 MOV: 0
+I: HDG: -0.64 MOV: 0
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: HDG: -0.64 MOV: 0
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: HDG: -0.64 MOV: 0
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 490, local: 491)
+W: All subevents in ranging counter 491 were aborted
+I: HDG: -0.64 MOV: 0
+I: HDG: -0.64 MOV: 0
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 492, local: 495)
+I: HDG: -0.64 MOV: 0
+I: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 495, local: 497)
+I: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 496, local: 497)
+I: HDG: -0.64 MOV: 0
+I: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 497, local: 498)
+I: HDG: -0.64 MOV: 0
+I: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 498, local: 499)
+I: HDG: -0.64 MOV: 0
+I: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 499, local: 500)
+W: Local step data appears malformed.
+I: 15928 DISTANCE: 14.674 m HDG: -0.64 MOV: 0
+I: HDG: -0.64 MOV: 0
+I: HDG: -0.64 MOV: 0
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: 15929 DISTANCE: 14.653 m HDG: -0.64 MOV: 0
+I: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 502, local: 501)
+I: HDG: -0.64 MOV: 0
+I: HDG: -0.64 MOV: 0
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: 15930 DISTANCE: 14.673 m HDG: -0.64 MOV: 0
+I: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 504, local: 503)
+I: HDG: -0.64 MOV: 0
+I: HDG: -0.64 MOV: 0
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: HDG: -0.64 MOV: 0
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: 15931 DISTANCE: 14.713 m HDG: -0.64 MOV: 0
+I: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 506, local: 505)
+I: HDG: -0.64 MOV: 0
+I: HDG: -0.64 MOV: 0
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: 15932 DISTANCE: 14.713 m HDG: -0.64 MOV: 0
+I: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 509, local: 508)
+I: HDG: -0.64 MOV: 0
+I: HDG: -0.64 MOV: 0
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: 15933 DISTANCE: 14.931 m HDG: -0.64 MOV: 0
+I: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 511, local: 510)
+I: HDG: -0.64 MOV: 0
+I: 15934 DISTANCE: 9.654 m HDG: -0.64 MOV: 0
+I: HDG: -0.64 MOV: 0
+I: HDG: -0.64 MOV: 0
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: HDG: -0.64 MOV: 0
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: 15935 DISTANCE: 14.931 m HDG: -0.64 MOV: 0
+I: HDG: -0.64 MOV: 0
+I: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 514, local: 516)
+I: HDG: -0.64 MOV: 0
+I: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 516, local: 517)
+I: HDG: -0.64 MOV: 0
+I: HDG: -0.64 MOV: 0
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: HDG: -0.64 MOV: 0
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 517, local: 518)
+I: HDG: -0.64 MOV: 0
+I: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 518, local: 521)
+I: HDG: -0.64 MOV: 0
+I: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 519, local: 522)
+W: All subevents in ranging counter 522 were aborted
+I: HDG: -0.64 MOV: 0
+I: 15936 DISTANCE: 14.953 m HDG: -0.64 MOV: 0
+I: HDG: -0.64 MOV: 0
+I: HDG: -0.64 MOV: 0
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: HDG: -0.64 MOV: 0
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: 15937 DISTANCE: 14.953 m HDG: -0.64 MOV: 0
+I: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 525, local: 524)
+I: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 526, local: 524)
+I: HDG: -0.64 MOV: 0
+I: 15938 DISTANCE: 14.953 m HDG: -0.64 MOV: 0
+I: HDG: -0.64 MOV: 0
+I: HDG: -0.64 MOV: 0
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: HDG: -0.64 MOV: 0
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: 15939 DISTANCE: 14.595 m HDG: -0.64 MOV: 0
+I: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 529, local: 528)
+I: HDG: -0.64 MOV: 0
+I: HDG: -0.64 MOV: 0
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 530, local: 531)
+I: HDG: -0.64 MOV: 0
+I: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 531, local: 533)
+I: HDG: -0.64 MOV: 0
+I: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 532, local: 534)
+I: HDG: -0.64 MOV: 0
+I: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 533, local: 535)
+I: HDG: -0.64 MOV: 0
+I: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 534, local: 536)
+I: HDG: -0.64 MOV: 0
+I: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 535, local: 537)
+I: HDG: -0.64 MOV: 0
+I: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 536, local: 538)
+I: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 537, local: 538)
+I: HDG: -0.64 MOV: 0
+I: 15940 DISTANCE: 14.534 m HDG: -0.64 MOV: 0
+I: HDG: -0.64 MOV: 0
+I: HDG: -0.64 MOV: 0
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: HDG: -0.64 MOV: 0
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: 15941 DISTANCE: 14.534 m HDG: -0.64 MOV: 0
+I: HDG: -0.64 MOV: 0
+I: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 541, local: 543)
+I: HDG: -0.64 MOV: 0
+I: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 542, local: 544)
+I: HDG: -0.64 MOV: 0
+I: HDG: -0.64 MOV: 0
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 544, local: 545)
+I: HDG: -0.64 MOV: 0
+I: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 545, local: 547)
+W: All subevents in ranging counter 547 were aborted
+I: HDG: -0.64 MOV: 0
+I: 15942 DISTANCE: 14.676 m HDG: -0.64 MOV: 0
+I: HDG: -0.64 MOV: 0
+I: HDG: -0.64 MOV: 0
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: HDG: -0.64 MOV: 0
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: 15943 DISTANCE: 14.708 m HDG: -0.64 MOV: 0
+I: HDG: -0.64 MOV: 0
+I: HDG: -0.64 MOV: 0
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: HDG: -0.64 MOV: 0
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 550, local: 552)
+I: HDG: -0.64 MOV: 0
+I: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 551, local: 555)
+I: HDG: -0.64 MOV: 0
+I: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 554, local: 556)
+I: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 555, local: 556)
+W: All subevents in ranging counter 556 were aborted
+I: HDG: -0.64 MOV: 0
+I: HDG: -0.64 MOV: 0
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: 15944 DISTANCE: 14.676 m HDG: -0.64 MOV: 0
+I: HDG: -0.64 MOV: 0
+I: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 558, local: 559)
+W: All subevents in ranging counter 559 were aborted
+I: HDG: -0.64 MOV: 0
+I: HDG: -0.64 MOV: 0
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: HDG: -0.64 MOV: 0
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: 15945 DISTANCE: 14.599 m HDG: -0.64 MOV: 0
+I: HDG: -0.64 MOV: 0
+I: HDG: -0.64 MOV: 0
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 561, local: 563)
+I: HDG: -0.64 MOV: 0
+I: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 563, local: 565)
+I: HDG: -0.64 MOV: 0
+I: HDG: -0.64 MOV: 0
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: HDG: -0.64 MOV: 0
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 564, local: 566)
+I: HDG: -0.64 MOV: 0
+I: HDG: -0.64 MOV: 0
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: HDG: -0.64 MOV: 0
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: HDG: -0.64 MOV: 0
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 566, local: 569)
+I: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 567, local: 569)
+W: All subevents in ranging counter 569 were aborted
+I: HDG: -0.64 MOV: 0
+I: HDG: -0.64 MOV: 0
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: 15946 DISTANCE: 14.599 m HDG: -0.64 MOV: 0
+I: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 574, local: 573)
+I: HDG: -0.64 MOV: 0
+I: 15947 DISTANCE: 14.731 m HDG: -0.64 MOV: 0
+I: HDG: -0.64 MOV: 0
+I: HDG: -0.64 MOV: 0
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: HDG: -0.64 MOV: 0
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: HDG: -0.64 MOV: 0
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: 15948 DISTANCE: 14.731 m HDG: -0.64 MOV: 0
+I: HDG: -0.64 MOV: 0
+I: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 577, local: 580)
+I: HDG: -0.64 MOV: 0
+I: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 578, local: 581)
+I: HDG: -0.64 MOV: 0
+I: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 581, local: 582)
+I: HDG: -0.64 MOV: 0
+I: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 582, local: 583)
+W: Local step data appears malformed.
+I: 15949 DISTANCE: 14.629 m HDG: -0.64 MOV: 0
+I: HDG: -0.64 MOV: 0
+I: HDG: -0.64 MOV: 0
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: 15950 DISTANCE: 14.613 m HDG: -0.64 MOV: 0
+I: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 585, local: 584)
+I: HDG: -0.64 MOV: 0
+I: HDG: -0.64 MOV: 0
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: 15951 DISTANCE: 14.816 m HDG: -0.64 MOV: 0
+I: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 587, local: 586)
+I: HDG: -0.64 MOV: 0
+I: HDG: -0.64 MOV: 0
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: 15952 DISTANCE: 14.720 m HDG: -0.64 MOV: 0
+I: HDG: -0.64 MOV: 0
+I: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 589, local: 590)
+I: HDG: -0.64 MOV: 0
+I: HDG: -0.64 MOV: 0
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 590, local: 591)
+I: HDG: -0.64 MOV: 0
+I: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 591, local: 593)
+W: All subevents in ranging counter 593 were aborted
+I: HDG: -0.64 MOV: 0
+I: 15953 DISTANCE: 14.763 m HDG: -0.64 MOV: 0
+I: HDG: -0.64 MOV: 0
+I: HDG: -0.64 MOV: 0
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: 15954 DISTANCE: 14.720 m HDG: -0.64 MOV: 0
+I: HDG: -0.64 MOV: 0
+I: HDG: -0.64 MOV: 0
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: HDG: -0.64 MOV: 0
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 596, local: 597)
+W: All subevents in ranging counter 597 were aborted
+I: HDG: -0.64 MOV: 0
+I: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 598, local: 600)
+I: HDG: -0.64 MOV: 0
+I: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 600, local: 601)
+I: HDG: -0.64 MOV: 0
+I: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 601, local: 602)
+I: HDG: -0.64 MOV: 0
+I: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 602, local: 603)
+I: HDG: -0.64 MOV: 0
+I: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 603, local: 604)
+W: All subevents in ranging counter 604 were aborted
+I: HDG: -0.64 MOV: 0
+I: HDG: -0.64 MOV: 0
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: 15955 DISTANCE: 14.763 m HDG: -0.64 MOV: 0
+I: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 606, local: 605)
+I: HDG: -0.64 MOV: 0
+I: HDG: -0.64 MOV: 0
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: 15956 DISTANCE: 14.801 m HDG: -0.64 MOV: 0
+I: HDG: -0.64 MOV: 0
+I: HDG: -0.64 MOV: 0
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: HDG: -0.64 MOV: 0
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: HDG: -0.64 MOV: 0
+I: HDG: -0.64 MOV: 0
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: HDG: -0.64 MOV: 0
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: HDG: -0.64 MOV: 0
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: HDG: -0.64 MOV: 1
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: HDG: -0.64 MOV: 1
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: HDG: -0.64 MOV: 1
+I: Dropped subevent results. Waiting for ranging data from peer.
+I: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 608, local: 609)
+W: All subevents in ranging counter 609 were aborted
+I: HDG: -0.63 MOV: 1
+I: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 610, local: 619)
+I: HDG: -0.63 MOV: 1
+I: Ranging data dropped as peer ranging counter doesn't match local ranging data counter. (peer: 619, local: 620)
+W: Local step data appears malformed.
+I: 15957 DISTANCE: 14.930 m HDG: -0.63 MOV: 1
+I: HDG: -0.63 MOV: 0
+I: 15958 DISTANCE: 15.028 m HDG: -0.63 MOV: 0
+I: HDG: -0.63 MOV: 0
+
+Terminating...
+Thanks for using picocom
