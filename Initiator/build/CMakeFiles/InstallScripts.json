@@ -1,0 +1,15 @@
+{
+	"InstallScripts" : 
+	[
+		"/home/god/Work/nrf_channel_sounding/ras_initiator/build/cmake_install.cmake",
+		"/home/god/Work/nrf_channel_sounding/ras_initiator/build/_sysbuild/cmake_install.cmake",
+		"/home/god/Work/nrf_channel_sounding/ras_initiator/build/_sysbuild/sysbuild/images/cmake_install.cmake",
+		"/home/god/Work/nrf_channel_sounding/ras_initiator/build/_sysbuild/sysbuild/images/bootloader/cmake_install.cmake",
+		"/home/god/Work/nrf_channel_sounding/ras_initiator/build/_sysbuild/sysbuild/images/firmware_loader/cmake_install.cmake",
+		"/home/god/Work/nrf_channel_sounding/ras_initiator/build/modules/nrf/cmake_install.cmake",
+		"/home/god/Work/nrf_channel_sounding/ras_initiator/build/modules/mcuboot/cmake_install.cmake",
+		"/home/god/Work/nrf_channel_sounding/ras_initiator/build/_sysbuild/sysbuild/images/boards/cmake_install.cmake",
+		"/home/god/Work/nrf_channel_sounding/ras_initiator/build/_sysbuild/sysbuild/images/soc/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

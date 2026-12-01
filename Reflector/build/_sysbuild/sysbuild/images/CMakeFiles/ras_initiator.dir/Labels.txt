@@ -1,0 +1,13 @@
+# Target labels
+ ras_initiator
+# Source files and their labels
+/home/god/Work/nrf_channel_sounding/ras_initiator/build/_sysbuild/sysbuild/images/CMakeFiles/ras_initiator
+/home/god/Work/nrf_channel_sounding/ras_initiator/build/_sysbuild/sysbuild/images/CMakeFiles/ras_initiator.rule
+/home/god/Work/nrf_channel_sounding/ras_initiator/build/_sysbuild/sysbuild/images/CMakeFiles/ras_initiator-complete.rule
+/home/god/Work/nrf_channel_sounding/ras_initiator/build/_sysbuild/sysbuild/images/ras_initiator-prefix/src/ras_initiator-stamp/ras_initiator-build.rule
+/home/god/Work/nrf_channel_sounding/ras_initiator/build/_sysbuild/sysbuild/images/ras_initiator-prefix/src/ras_initiator-stamp/ras_initiator-configure.rule
+/home/god/Work/nrf_channel_sounding/ras_initiator/build/_sysbuild/sysbuild/images/ras_initiator-prefix/src/ras_initiator-stamp/ras_initiator-download.rule
+/home/god/Work/nrf_channel_sounding/ras_initiator/build/_sysbuild/sysbuild/images/ras_initiator-prefix/src/ras_initiator-stamp/ras_initiator-install.rule
+/home/god/Work/nrf_channel_sounding/ras_initiator/build/_sysbuild/sysbuild/images/ras_initiator-prefix/src/ras_initiator-stamp/ras_initiator-mkdir.rule
+/home/god/Work/nrf_channel_sounding/ras_initiator/build/_sysbuild/sysbuild/images/ras_initiator-prefix/src/ras_initiator-stamp/ras_initiator-patch.rule
+/home/god/Work/nrf_channel_sounding/ras_initiator/build/_sysbuild/sysbuild/images/ras_initiator-prefix/src/ras_initiator-stamp/ras_initiator-update.rule

@@ -1,0 +1,43 @@
+{
+	"sources" : 
+	[
+		{
+			"file" : "/home/god/Work/nrf_channel_sounding/ras_initiator/build/_sysbuild/sysbuild/images/CMakeFiles/ras_initiator"
+		},
+		{
+			"file" : "/home/god/Work/nrf_channel_sounding/ras_initiator/build/_sysbuild/sysbuild/images/CMakeFiles/ras_initiator.rule"
+		},
+		{
+			"file" : "/home/god/Work/nrf_channel_sounding/ras_initiator/build/_sysbuild/sysbuild/images/CMakeFiles/ras_initiator-complete.rule"
+		},
+		{
+			"file" : "/home/god/Work/nrf_channel_sounding/ras_initiator/build/_sysbuild/sysbuild/images/ras_initiator-prefix/src/ras_initiator-stamp/ras_initiator-build.rule"
+		},
+		{
+			"file" : "/home/god/Work/nrf_channel_sounding/ras_initiator/build/_sysbuild/sysbuild/images/ras_initiator-prefix/src/ras_initiator-stamp/ras_initiator-configure.rule"
+		},
+		{
+			"file" : "/home/god/Work/nrf_channel_sounding/ras_initiator/build/_sysbuild/sysbuild/images/ras_initiator-prefix/src/ras_initiator-stamp/ras_initiator-download.rule"
+		},
+		{
+			"file" : "/home/god/Work/nrf_channel_sounding/ras_initiator/build/_sysbuild/sysbuild/images/ras_initiator-prefix/src/ras_initiator-stamp/ras_initiator-install.rule"
+		},
+		{
+			"file" : "/home/god/Work/nrf_channel_sounding/ras_initiator/build/_sysbuild/sysbuild/images/ras_initiator-prefix/src/ras_initiator-stamp/ras_initiator-mkdir.rule"
+		},
+		{
+			"file" : "/home/god/Work/nrf_channel_sounding/ras_initiator/build/_sysbuild/sysbuild/images/ras_initiator-prefix/src/ras_initiator-stamp/ras_initiator-patch.rule"
+		},
+		{
+			"file" : "/home/god/Work/nrf_channel_sounding/ras_initiator/build/_sysbuild/sysbuild/images/ras_initiator-prefix/src/ras_initiator-stamp/ras_initiator-update.rule"
+		}
+	],
+	"target" : 
+	{
+		"labels" : 
+		[
+			"ras_initiator"
+		],
+		"name" : "ras_initiator"
+	}
+}

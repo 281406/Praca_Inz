@@ -1,0 +1,10 @@
+/* MPU6050 on I2C. main.c talks to it directly, so it is just an I2C device here. */
+&i2c22 {
+    status = "okay";
+
+    mpu6050: mpu6050@68 {
+        compatible = "i2c-device";
+        reg = <0x68>;
+        status = "okay";
+    };
+};

@@ -1,0 +1,53 @@
+cmake:
+  application:
+    configuration-dir: '/home/god/Work/nrf_channel_sounding/ras_initiator'
+    source-dir: '/home/god/Work/nrf_channel_sounding/ras_initiator'
+  board:
+    name: 'xiao_nrf54l15'
+    path:
+     - '/home/god/ncs/v3.3.1/zephyr/boards/seeed/xiao_nrf54l15'
+    qualifiers: 'nrf54l15/cpuapp'
+    revision: ''
+  devicetree:
+    bindings-dirs:
+     - '/home/god/ncs/v3.3.1/nrf/dts/bindings'
+     - '/home/god/ncs/v3.3.1/zephyr/dts/bindings'
+    files:
+     - '/home/god/ncs/v3.3.1/zephyr/boards/seeed/xiao_nrf54l15/xiao_nrf54l15_nrf54l15_cpuapp.dts'
+    include-dirs:
+     - '/home/god/ncs/v3.3.1/nrf/include'
+     - '/home/god/ncs/v3.3.1/nrf/dts/common'
+     - '/home/god/ncs/v3.3.1/nrf/dts/riscv'
+     - '/home/god/ncs/v3.3.1/nrf/dts/arm'
+     - '/home/god/ncs/v3.3.1/nrf/dts'
+     - '/home/god/ncs/v3.3.1/zephyr/include'
+     - '/home/god/ncs/v3.3.1/zephyr/include/zephyr'
+     - '/home/god/ncs/v3.3.1/zephyr/dts/common'
+     - '/home/god/ncs/v3.3.1/zephyr/dts/vendor'
+     - '/home/god/ncs/v3.3.1/zephyr/dts/rx'
+     - '/home/god/ncs/v3.3.1/zephyr/dts/x86'
+     - '/home/god/ncs/v3.3.1/zephyr/dts/xtensa'
+     - '/home/god/ncs/v3.3.1/zephyr/dts/sparc'
+     - '/home/god/ncs/v3.3.1/zephyr/dts/riscv'
+     - '/home/god/ncs/v3.3.1/zephyr/dts/posix'
+     - '/home/god/ncs/v3.3.1/zephyr/dts/arm64'
+     - '/home/god/ncs/v3.3.1/zephyr/dts/arm'
+     - '/home/god/ncs/v3.3.1/zephyr/dts/arc'
+     - '/home/god/ncs/v3.3.1/zephyr/dts'
+  kconfig:
+    files:
+     - '/home/god/ncs/v3.3.1/zephyr/boards/seeed/xiao_nrf54l15/xiao_nrf54l15_nrf54l15_cpuapp_defconfig'
+     - '/home/god/Work/nrf_channel_sounding/ras_initiator/prj.conf'
+     - '/home/god/Work/nrf_channel_sounding/ras_initiator/build/ras_initiator/zephyr/.config.sysbuild'
+    user-files:
+     - '/home/god/Work/nrf_channel_sounding/ras_initiator/prj.conf'
+  toolchain:
+    name: 'zephyr'
+    path: '/home/god/ncs/toolchains/911f4c5c26/opt/zephyr-sdk'
+  vendor-specific:
+    nordic:
+      svdfile: '/home/god/ncs/v3.3.1/modules/hal/nordic/nrfx/bsp/stable/mdk/nrf54l15_application.svd'
+  zephyr:
+    version: '4.3.99'
+    zephyr-base: '/home/god/ncs/v3.3.1/zephyr'
+version: '0.1.0'

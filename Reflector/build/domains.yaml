@@ -1,0 +1,7 @@
+default: ras_initiator
+build_dir: /home/god/Work/nrf_channel_sounding/ras_initiator/build
+domains:
+  - name: ras_initiator
+    build_dir: /home/god/Work/nrf_channel_sounding/ras_initiator/build/ras_initiator
+flash_order:
+  - ras_initiator

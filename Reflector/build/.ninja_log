@@ -1,0 +1,27 @@
+# ninja log v7
+2	8	1796122991210369095	_sysbuild/sysbuild/images/ras_initiator-prefix/src/ras_initiator-stamp/ras_initiator-mkdir	85bb870fd43f9888
+2	8	1796122991210369095	/home/god/Work/nrf_channel_sounding/ras_initiator/build/_sysbuild/sysbuild/images/ras_initiator-prefix/src/ras_initiator-stamp/ras_initiator-mkdir	85bb870fd43f9888
+8	13	1796122991216369130	_sysbuild/sysbuild/images/ras_initiator-prefix/src/ras_initiator-stamp/ras_initiator-download	143336248f0096d1
+8	13	1796122991216369130	/home/god/Work/nrf_channel_sounding/ras_initiator/build/_sysbuild/sysbuild/images/ras_initiator-prefix/src/ras_initiator-stamp/ras_initiator-download	143336248f0096d1
+13	20	1796122991222369166	_sysbuild/sysbuild/images/ras_initiator-prefix/src/ras_initiator-stamp/ras_initiator-update	ec73df8d8e1aef23
+13	20	1796122991222369166	/home/god/Work/nrf_channel_sounding/ras_initiator/build/_sysbuild/sysbuild/images/ras_initiator-prefix/src/ras_initiator-stamp/ras_initiator-update	ec73df8d8e1aef23
+20	26	1796122991228369201	_sysbuild/sysbuild/images/ras_initiator-prefix/src/ras_initiator-stamp/ras_initiator-patch	ad3285659f0393b9
+20	26	1796122991228369201	/home/god/Work/nrf_channel_sounding/ras_initiator/build/_sysbuild/sysbuild/images/ras_initiator-prefix/src/ras_initiator-stamp/ras_initiator-patch	ad3285659f0393b9
+26	31	1796122991234369236	_sysbuild/sysbuild/images/ras_initiator-prefix/src/ras_initiator-stamp/ras_initiator-configure	858b049980fca50a
+26	31	1796122991234369236	/home/god/Work/nrf_channel_sounding/ras_initiator/build/_sysbuild/sysbuild/images/ras_initiator-prefix/src/ras_initiator-stamp/ras_initiator-configure	858b049980fca50a
+31	40753	1796122991235777297	_sysbuild/sysbuild/images/ras_initiator-prefix/src/ras_initiator-stamp/ras_initiator-build	26463635f4c6e292
+31	40753	1796122991235777297	/home/god/Work/nrf_channel_sounding/ras_initiator/build/_sysbuild/sysbuild/images/ras_initiator-prefix/src/ras_initiator-stamp/ras_initiator-build	26463635f4c6e292
+40753	40756	1796123031956595931	_sysbuild/sysbuild/images/ras_initiator-prefix/src/ras_initiator-stamp/ras_initiator-install	9d3d6f21f2499dcb
+40753	40756	1796123031956595931	/home/god/Work/nrf_channel_sounding/ras_initiator/build/_sysbuild/sysbuild/images/ras_initiator-prefix/src/ras_initiator-stamp/ras_initiator-install	9d3d6f21f2499dcb
+40756	40762	1796123031965595978	_sysbuild/sysbuild/images/CMakeFiles/ras_initiator-complete	b5144278c9d20d77
+40756	40762	1796123031965595978	_sysbuild/sysbuild/images/ras_initiator-prefix/src/ras_initiator-stamp/ras_initiator-done	b5144278c9d20d77
+40756	40762	1796123031965595978	/home/god/Work/nrf_channel_sounding/ras_initiator/build/_sysbuild/sysbuild/images/CMakeFiles/ras_initiator-complete	b5144278c9d20d77
+40756	40762	1796123031965595978	/home/god/Work/nrf_channel_sounding/ras_initiator/build/_sysbuild/sysbuild/images/ras_initiator-prefix/src/ras_initiator-stamp/ras_initiator-done	b5144278c9d20d77
+2	49	1796123037277623521	_sysbuild/sysbuild/images/ras_initiator-prefix/src/ras_initiator-stamp/ras_initiator-build	26463635f4c6e292
+2	49	1796123037277623521	/home/god/Work/nrf_channel_sounding/ras_initiator/build/_sysbuild/sysbuild/images/ras_initiator-prefix/src/ras_initiator-stamp/ras_initiator-build	26463635f4c6e292
+49	51	1796123037324623762	_sysbuild/sysbuild/images/ras_initiator-prefix/src/ras_initiator-stamp/ras_initiator-install	9d3d6f21f2499dcb
+49	51	1796123037324623762	/home/god/Work/nrf_channel_sounding/ras_initiator/build/_sysbuild/sysbuild/images/ras_initiator-prefix/src/ras_initiator-stamp/ras_initiator-install	9d3d6f21f2499dcb
+51	59	1796123037333623809	_sysbuild/sysbuild/images/CMakeFiles/ras_initiator-complete	b5144278c9d20d77
+51	59	1796123037333623809	_sysbuild/sysbuild/images/ras_initiator-prefix/src/ras_initiator-stamp/ras_initiator-done	b5144278c9d20d77
+51	59	1796123037333623809	/home/god/Work/nrf_channel_sounding/ras_initiator/build/_sysbuild/sysbuild/images/CMakeFiles/ras_initiator-complete	b5144278c9d20d77
+51	59	1796123037333623809	/home/god/Work/nrf_channel_sounding/ras_initiator/build/_sysbuild/sysbuild/images/ras_initiator-prefix/src/ras_initiator-stamp/ras_initiator-done	b5144278c9d20d77

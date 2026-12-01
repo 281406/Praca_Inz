@@ -1,0 +1,2 @@
+# Load Zephyr board defconfig descriptions.
+osource "/home/god/ncs/v3.3.1/zephyr/boards/seeed/xiao_nrf54l15/Kconfig.defconfig"

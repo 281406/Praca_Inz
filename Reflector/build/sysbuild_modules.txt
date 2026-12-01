@@ -1,0 +1,2 @@
+"nrf":"/home/god/ncs/v3.3.1/nrf":"/home/god/ncs/v3.3.1/nrf/sysbuild"
+"mcuboot":"/home/god/ncs/v3.3.1/bootloader/mcuboot":"/home/god/ncs/v3.3.1/bootloader/mcuboot/boot/zephyr/sysbuild"
